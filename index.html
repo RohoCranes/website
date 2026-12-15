@@ -3,246 +3,3193 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roho Cranes — Heavy Lifting &amp; Crane Equipment</title>
-  <style>
-    :root {
-      --bg: #f6f7f9;
-      --surface: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --accent: #d97706;
-      --accent-dark: #b45309;
-      --border: #e2e8f0;
+  <title>Roho Cranes — Global Tower Crane Supply | RohoCranes.com</title>
+  <script type="application/json" id="roho-stock-metadata">
+    {
+      "site": "RohoCranes.com",
+      "idFormat": "5-digit sequential ID starting with last 2 digits of Thai Buddhist year (BE = Gregorian + 543, e.g. 69001)",
+      "categories": [
+        "All",
+        "Luffing",
+        "Saddle / Hammerhead",
+        "Flat-Top / Topless",
+        "Hydraulic Luffing",
+        "Derrick / Roof Crane"
+      ],
+      "photoBehavior": "Opens inspection photo gallery modal on crane title/description click or shows Photos on Request"
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.55;
-    }
-    header {
-      background: #0f172a;
-      color: #fff;
-      padding: 1.15rem 1.5rem;
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-    .nav {
-      max-width: 1160px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-    .brand { font-size: 1.25rem; font-weight: 700; letter-spacing: 0.02em; }
-    .brand span { color: var(--accent); }
-    nav a {
-      color: #e2e8f0;
-      text-decoration: none;
-      margin-left: 1.25rem;
-      font-size: 0.95rem;
-    }
-    nav a:hover { color: var(--accent); }
-    .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #fff;
-      padding: 3.5rem 1.5rem;
-    }
-    .hero-inner { max-width: 1160px; margin: 0 auto; }
-    .hero h1 { font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.15; margin-bottom: 0.85rem; }
-    .hero p { color: #cbd5e1; max-width: 720px; font-size: 1.02rem; margin-bottom: 1.5rem; }
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      padding: 0.68rem 1.15rem;
-      border-radius: 0.5rem;
-      text-decoration: none;
-      font-weight: 600;
-      border: none;
-      cursor: pointer;
-      font-size: 0.9rem;
-    }
-    .btn:hover { background: var(--accent-dark); }
-    .btn-ghost {
-      background: #f1f5f9;
-      color: var(--ink);
-      border: 1px solid #cbd5e1;
-    }
-    .btn-ghost:hover { background: #e2e8f0; }
-    main { max-width: 1160px; margin: 0 auto; padding: 2.5rem 1.5rem; }
-    section { margin-bottom: 3.25rem; }
-    h2 { font-size: 1.65rem; margin-bottom: 0.4rem; }
-    .section-sub { color: var(--muted); margin-bottom: 1.25rem; }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
-    .filter-btn {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      padding: 0.45rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--ink);
-      color: #fff;
-      border-color: var(--ink);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.2rem;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-    .card:hover {
-      border-color: var(--accent);
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.55rem;
-      flex-wrap: wrap;
-    }
-    .stock-badge {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #0f172a;
-      background: #e2e8f0;
-      padding: 0.2rem 0.5rem;
-      border-radius: 0.35rem;
-    }
-    .hover-photo {
-      display: none;
-      margin-top: 0.75rem;
-      border-radius: 0.5rem;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: #f8fafc;
-    }
-    .card:hover .hover-photo,
-    .card.pinned .hover-photo {
-      display: block;
-    }
-    .hover-photo img {
-      width: 100%;
-      height: 165px;
-      object-fit: cover;
-      display: block;
-    }
-    .photo-caption {
-      padding: 0.45rem 0.65rem;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-    .tag {
-      display: inline-block;
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--accent-dark);
-      background: #fef3c7;
-      padding: 0.2rem 0.55rem;
-      border-radius: 999px;
-    }
-    .card h3 { font-size: 1.12rem; margin-bottom: 0.35rem; }
-    .specs { list-style: none; color: var(--muted); font-size: 0.9rem; margin: 0.65rem 0 1rem; }
-    .specs li { margin-bottom: 0.22rem; }
-    .card-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    window.applyLogoFallback = function (imgEl) {
+      if (!imgEl || imgEl.dataset.fallbackApplied === 'true') return;
+      imgEl.dataset.fallbackApplied = 'true';
+      const svgString = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><circle cx="100" cy="100" r="88" fill="#ffffff" stroke="#d91c24" stroke-width="18"/><text x="100" y="138" text-anchor="middle" fill="#2548b8" font-family="Inter, Arial, Helvetica, sans-serif" font-size="112" font-weight="800">R</text></svg>';
+      const placeholder = document.createElement('span');
+      placeholder.className = 'roho-fallback-mark';
+      placeholder.setAttribute('aria-label', imgEl.alt || 'Roho Cranes Logo');
+      placeholder.innerHTML = svgString;
+      if (imgEl.parentNode) {
+        imgEl.parentNode.replaceChild(placeholder, imgEl);
+      }
+    };
 
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.72);
-      display: none;
+    window.renderHeaderBannerFallback = function (imgEl) {
+      if (!imgEl || imgEl.dataset.bannerFallbackApplied === 'true') return;
+      imgEl.dataset.bannerFallbackApplied = 'true';
+
+      try {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1200;
+        canvas.height = 220;
+        const ctx = canvas.getContext('2d');
+        if (ctx) {
+          // Crimson & deep navy crane banner backdrop matching Header.JPG
+          const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+          grad.addColorStop(0, '#7f1d1d');
+          grad.addColorStop(0.35, '#dc2626');
+          grad.addColorStop(0.75, '#ef4444');
+          grad.addColorStop(1, '#991b1b');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          // Dark silhouette shading & structural crane truss lines
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.34)';
+          ctx.beginPath();
+          ctx.ellipse(260, 195, 290, 75, 0, 0, Math.PI * 2);
+          ctx.ellipse(940, 200, 320, 85, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = 'rgba(15, 23, 42, 0.55)';
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(0, 34);
+          ctx.lineTo(1200, 34);
+          ctx.moveTo(0, 78);
+          ctx.lineTo(1200, 78);
+          ctx.stroke();
+
+          for (let x = 0; x < 1200; x += 48) {
+            ctx.beginPath();
+            ctx.moveTo(x, 34);
+            ctx.lineTo(x + 24, 78);
+            ctx.lineTo(x + 48, 34);
+            ctx.stroke();
+          }
+
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.48)';
+          ctx.fillRect(545, 78, 72, 142);
+          ctx.fillRect(465, 52, 86, 56);
+        }
+
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+        if (dataUrl && dataUrl.startsWith('data:image/jpeg')) {
+          imgEl.src = dataUrl;
+          return;
+        }
+      } catch (err) {
+        // Ignore canvas export restrictions and keep CSS gradient fallback visible
+      }
+    };
+  </script>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    .roho-logo-lock {
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      display: block;
+    }
+
+    .roho-fallback-mark {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 1rem;
-      z-index: 50;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal {
-      background: var(--surface);
-      border-radius: 0.75rem;
-      max-width: 560px;
       width: 100%;
-      padding: 1.35rem;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+      height: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 9999px;
+      overflow: hidden;
     }
-    .modal img {
-      width: 100%;
-      max-height: 300px;
-      object-fit: cover;
-      border-radius: 0.5rem;
-      margin: 0.75rem 0;
-    }
-    .modal-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 
-    form {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1.65rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-    }
-    label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 0.35rem; }
-    input, select, textarea {
+    .roho-fallback-mark svg {
       width: 100%;
-      padding: 0.65rem 0.75rem;
-      border: 1px solid #cbd5e1;
-      border-radius: 0.45rem;
-      font-family: inherit;
-      font-size: 0.95rem;
-      background: #fff;
+      height: 100%;
+      display: block;
     }
-    .full { grid-column: 1 / -1; }
-    .status { margin-top: 0.75rem; font-size: 0.92rem; color: #065f46; font-weight: 600; }
-    footer {
-      background: #0f172a;
-      color: #94a3b8;
-      text-align: center;
-      padding: 1.5rem;
-      font-size: 0.9rem;
+
+    .hero-grid-bg {
+      background-color: #091326;
+      background-image:
+        linear-gradient(to right, rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(220, 38, 38, 0.07) 1px, transparent 1px),
+        radial-gradient(circle at 82% 20%, rgba(37, 99, 235, 0.24), transparent 52%);
+      background-size: 44px 44px, 44px 44px, 100% 100%;
     }
   </style>
 </head>
-<body>
-  <header>
-    <div class="nav">
-      <div class="brand">ROHO <span>CRANES</span></div>
-      <nav>
-        <a href="#catalog">Equipment by Type</a>
-        <a href="#quote">Request a Quote</a>
-      </nav>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 relative overflow-hidden bg-[#091326] border-b border-red-900/60 text-white">
+    <img
+      src="Header.JPG"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 w-full h-full object-cover object-center opacity-55"
+      onerror="if (!this.dataset.altTried) { this.dataset.altTried = '1'; this.src = 'Header_3.jpg'; } else { window.renderHeaderBannerFallback(this); }"
+    />
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#091326]/85 via-[#091326]/55 to-[#091326]/80"
+    ></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Brand Logo + Domain Badge -->
+        <a href="#" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-full bg-white p-0.5 flex items-center justify-center shadow-md overflow-hidden shrink-0">
+            <img
+              src="New Logo Large.jpeg"
+              alt="Roho Cranes Logo"
+              class="w-full h-full roho-logo-lock"
+              onerror="window.applyLogoFallback(this)"
+            />
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-extrabold tracking-tight text-lg sm:text-xl text-white">ROHO CRANES</span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-md text-xs font-semibold bg-blue-900/80 text-blue-200 border border-blue-700/60">
+                RohoCranes.com
+              </span>
+            </div>
+            <span class="text-[11px] text-blue-200/80 tracking-wide font-medium">Global Tower Crane Supply</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <a href="#cranes" class="hover:text-white transition-colors py-2">Cranes</a>
+          <a href="#types" class="hover:text-white transition-colors py-2">Types</a>
+          <a href="#global-supply" class="hover:text-white transition-colors py-2">Global Supply</a>
+          <a href="#why-roho" class="hover:text-white transition-colors py-2">Why Roho</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="downloadGitHubIndexHtml()"
+            class="hidden lg:inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl text-xs font-semibold bg-blue-950/90 hover:bg-blue-900 text-blue-100 border border-blue-700/60 transition-all cursor-pointer"
+          >
+            Download index.html
+          </button>
+
+          <a
+            href="#quote"
+            onclick="prefillInquiry('General Tower Crane Quote')"
+            class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-700 text-white shadow-sm transition-all cursor-pointer"
+          >
+            Request Quote
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-200 hover:text-white hover:bg-blue-950/70 border border-blue-800/60 transition-colors cursor-pointer"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-[#070f1e] border-t border-blue-900/70 px-4 pt-3 pb-5 space-y-2">
+      <a href="#cranes" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-blue-950 hover:text-white">Cranes</a>
+      <a href="#types" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-blue-950 hover:text-white">Types</a>
+      <a href="#global-supply" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-blue-950 hover:text-white">Global Supply</a>
+      <a href="#why-roho" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-blue-950 hover:text-white">Why Roho</a>
+      <div class="pt-2">
+        <a
+          href="#quote"
+          onclick="closeMobileMenu(); prefillInquiry('General Tower Crane Quote');"
+          class="block w-full text-center px-4 py-3 rounded-xl text-base font-semibold bg-red-600 hover:bg-red-700 text-white"
+        >
+          Request Quote
+        </a>
+      </div>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-inner">
-      <h1>Tower Cranes, Mobile &amp; Crawler Cranes, and Structural Systems</h1>
-      <p>Every item has a unique stock number for quick reference. Photos stay hidden until you hover over or click an item.</p>
+  <main id="main-content" class="pt-16 lg:pt-20">
+    <!-- Hero Section -->
+    <section class="hero-grid-bg text-white relative overflow-hidden border-b border-blue-900/60">
+      <img
+        src="Header.JPG"
+        alt="Roho Cranes Header Banner"
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 w-full h-full object-cover object-center opacity-40"
+        onerror="if (!this.dataset.altTried) { this.dataset.altTried = '1'; this.src = 'Header_3.jpg'; } else { window.renderHeaderBannerFallback(this); }"
+      />
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#091326]/90 via-[#091326]/65 to-[#091326]/85"
+      ></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="max-w-3xl space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-950/80 border border-red-500/40 text-xs sm:text-sm font-medium text-blue-100">
+            <span class="w-5 h-5 rounded-full bg-white p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src="New Logo Large.jpeg"
+                alt="Roho Cranes Emblem"
+                class="w-full h-full roho-logo-lock"
+                onerror="window.applyLogoFallback(this)"
+              />
+            </span>
+            <span>New &amp; Certified Used Tower Cranes &bull; Worldwide Supply</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white">
+            Heavy Tower Cranes Built for <span class="text-red-500">Global Skylines.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            <strong class="text-white font-semibold">RohoCranes.com</strong> sources, inspects, and supplies new and used luffing jib, saddle hammerhead, flat-top topless, hydraulic luffing, and derrick roof tower cranes for contractors and fleet operators worldwide.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a
+              href="#cranes"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-base font-semibold bg-red-600 hover:bg-red-700 text-white shadow-lg shadow-red-950/50 transition-all cursor-pointer"
+            >
+              Explore Available Cranes
+            </a>
+            <a
+              href="#quote"
+              onclick="prefillInquiry('Requesting Crane Availability & Spec Sheet')"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-base font-semibold bg-blue-950/80 hover:bg-blue-900 text-white border border-blue-700/70 transition-all cursor-pointer"
+            >
+              Request Spec &amp; Quote
+            </a>
+          </div>
+
+          <!-- Key Value Props -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-blue-900/60 text-sm">
+            <div>
+              <p class="font-bold text-white">New &amp; Used Fleet</p>
+              <p class="text-slate-400 text-xs mt-0.5">Stock cranes &amp; build allocations</p>
+            </div>
+            <div>
+              <p class="font-bold text-white">Export &amp; Port Ready</p>
+              <p class="text-slate-400 text-xs mt-0.5">Container &amp; flat-rack logistics</p>
+            </div>
+            <div>
+              <p class="font-bold text-white">Technical Support</p>
+              <p class="text-slate-400 text-xs mt-0.5">Load charts, mast &amp; tie specs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Tower Crane Inventory & Categories Explorer -->
+    <section id="cranes" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-red-600 mb-1.5">Available Inventory</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              Tower Crane Inventory &amp; Categories
+            </h2>
+            <p class="text-slate-600 mt-2 max-w-2xl">
+              Filter current new and used tower crane stock by category, max capacity, tip load, jib/boom length, availability, or condition. Click any crane title or description to view available photos.
+            </p>
+          </div>
+          <div id="inventory-count" class="text-sm font-semibold text-slate-700 bg-white px-4 py-2 rounded-xl border border-slate-200 shadow-sm shrink-0">
+            Showing stock
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-8 shadow-sm space-y-4">
+          <!-- Category Tabs -->
+          <div id="category-tabs-bar" role="tablist" aria-label="Crane categories" class="flex flex-wrap gap-2">
+            <button type="button" data-category="All" class="category-tab active-tab px-4 py-2 rounded-xl text-sm font-semibold bg-[#091326] text-white transition-all cursor-pointer">
+              All
+            </button>
+            <button type="button" data-category="Luffing" class="category-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Luffing
+            </button>
+            <button type="button" data-category="Saddle / Hammerhead" class="category-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Saddle / Hammerhead
+            </button>
+            <button type="button" data-category="Flat-Top / Topless" class="category-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Flat-Top / Topless
+            </button>
+            <button type="button" data-category="Hydraulic Luffing" class="category-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Hydraulic Luffing
+            </button>
+            <button type="button" data-category="Derrick / Roof Crane" class="category-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Derrick / Roof Crane
+            </button>
+          </div>
+
+          <!-- Field Filters Matching Stock Card Fields -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 pt-2 border-t border-slate-100">
+            <div>
+              <label for="brand-filter" class="block text-xs font-semibold text-slate-700 mb-1">
+                Brand
+              </label>
+              <select
+                id="brand-filter"
+                onchange="handleFilterChange('brand', this.value)"
+                class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+              >
+                <option value="All">All Brands</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="capacity-filter" class="block text-xs font-semibold text-slate-700 mb-1">
+                Max Capacity
+              </label>
+              <select
+                id="capacity-filter"
+                onchange="handleFilterChange('capacity', this.value)"
+                class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+              >
+                <option value="All">All Capacities</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="tipload-filter" class="block text-xs font-semibold text-slate-700 mb-1">
+                Tip Load
+              </label>
+              <select
+                id="tipload-filter"
+                onchange="handleFilterChange('tipload', this.value)"
+                class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+              >
+                <option value="All">All Tip Loads</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="jib-filter" class="block text-xs font-semibold text-slate-700 mb-1">
+                Jib / Boom
+              </label>
+              <select
+                id="jib-filter"
+                onchange="handleFilterChange('jib', this.value)"
+                class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+              >
+                <option value="All">All Jib / Boom</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="availability-filter" class="block text-xs font-semibold text-slate-700 mb-1">
+                Availability
+              </label>
+              <select
+                id="availability-filter"
+                onchange="handleFilterChange('availability', this.value)"
+                class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+              >
+                <option value="All">All Availability</option>
+              </select>
+            </div>
+
+            <div class="flex items-end">
+              <button
+                type="button"
+                onclick="resetInventoryFilters()"
+                class="w-full px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 transition-colors cursor-pointer"
+              >
+                Reset Filters
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inventory Cards Grid -->
+        <div id="inventory-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="inventory-empty" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center mt-6">
+          <p class="text-lg font-bold text-slate-900">No tower cranes match the selected filters</p>
+          <p class="text-sm text-slate-600 mt-1">Try resetting filters or request custom sourcing for your project load chart.</p>
+          <button
+            type="button"
+            onclick="resetInventoryFilters()"
+            class="mt-4 inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-700 text-white cursor-pointer"
+          >
+            Reset Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crane Types Breakdown -->
+    <section id="types" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-red-600 mb-1.5">Engineering &amp; Application Guide</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Crane Types &amp; When Contractors Use Each
+          </h2>
+          <p class="text-slate-600 mt-2.5">
+            Choosing the right crane configuration affects slewing clearance, reach, hoisting envelope, and jobsite logistics.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Luffing Jib -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-lg text-xs font-bold bg-blue-950 text-white">01 &bull; LUFFING JIB</span>
+                <span class="text-xs font-semibold text-slate-500">High-Density Sites</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2.5">Luffing Jib Tower Cranes</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Designed with a hinged boom that raises and lowers vertically, minimizing out-of-service slewing radius and avoiding neighboring buildings or airspace restrictions.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Best for:</strong> Dense city centers, towers near existing high-rises, and tight urban plots.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Key advantage:</strong> Compact weathervaning arc and strong lifting at steep boom angles.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500">Urban &amp; High-Rise</span>
+              <button
+                type="button"
+                onclick="filterByCategoryAndScroll('Luffing')"
+                class="text-sm font-semibold text-red-600 hover:text-red-700 cursor-pointer"
+              >
+                View Luffing Stock &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Saddle / Hammerhead -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-lg text-xs font-bold bg-blue-700 text-white">02 &bull; SADDLE / HAMMERHEAD</span>
+                <span class="text-xs font-semibold text-slate-500">Long Reach &amp; Heavy Lift</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2.5">Saddle / Hammerhead (Topkit)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Features a horizontal load jib with a moving trolley, a counter-jib with ballast, and an apex tower peak using pendant tie bars for high structural efficiency.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Best for:</strong> Large commercial footprints, precast concrete, industrial plants, and civil works.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Key advantage:</strong> Long horizontal trolley reach and strong capacity across wide work zones.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500">Civil &amp; Wide-Span</span>
+              <button
+                type="button"
+                onclick="filterByCategoryAndScroll('Saddle / Hammerhead')"
+                class="text-sm font-semibold text-red-600 hover:text-red-700 cursor-pointer"
+              >
+                View Hammerhead Stock &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Flat-Top / Topless -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-lg text-xs font-bold bg-red-600 text-white">03 &bull; FLAT-TOP / TOPLESS</span>
+                <span class="text-xs font-semibold text-slate-500">Multi-Crane &amp; Fast Rigging</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2.5">Flat-Top / Topless Tower Cranes</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Eliminates the traditional A-frame top peak and pendant lines, transferring jib bending loads directly through structural jib sections for a lower vertical profile.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Best for:</strong> Multi-crane sites, flight-path or height-sensitive zones, and phased modular builds.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Key advantage:</strong> Practical vertical stacking of overlapping jibs and streamlined assembly.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500">Modular &amp; Multi-Unit</span>
+              <button
+                type="button"
+                onclick="filterByCategoryAndScroll('Flat-Top / Topless')"
+                class="text-sm font-semibold text-red-600 hover:text-red-700 cursor-pointer"
+              >
+                View Flat-Top Stock &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Hydraulic Luffing -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-lg text-xs font-bold bg-blue-800 text-white">04 &bull; HYDRAULIC LUFFING</span>
+                <span class="text-xs font-semibold text-slate-500">Cylinder Boom Control</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2.5">Hydraulic Luffing Cranes</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Uses hydraulic luffing cylinders to elevate and lower the jib smoothly, combining controlled boom geometry with responsive luffing adjustments in constrained zones.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Best for:</strong> Restricted urban envelopes, adjacent structures, and variable boom-angle lifts.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Key advantage:</strong> Smooth hydraulic boom luffing and compact slewing clearance.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500">Hydraulic Boom</span>
+              <button
+                type="button"
+                onclick="filterByCategoryAndScroll('Hydraulic Luffing')"
+                class="text-sm font-semibold text-red-600 hover:text-red-700 cursor-pointer"
+              >
+                View Hydraulic Stock &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Derrick / Roof Crane -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-lg text-xs font-bold bg-[#091326] text-white">05 &bull; DERRICK / ROOF CRANE</span>
+                <span class="text-xs font-semibold text-slate-500">Rooftop &amp; Upper-Tier</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2.5">Derrick / Roof Cranes</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                Mounted on building slabs, grillages, or upper structural levels to handle rooftop equipment placement, facade panels, and high-elevation lifts without a full ground tower.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Best for:</strong> Rooftop MEP chillers/plant, late-stage facade work, and upper-level steel.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-red-600 font-bold">&bull;</span>
+                  <span><strong>Key advantage:</strong> Direct elevated positioning where ground-based towers are impractical.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500">Rooftop &amp; Grillage</span>
+              <button
+                type="button"
+                onclick="filterByCategoryAndScroll('Derrick / Roof Crane')"
+                class="text-sm font-semibold text-red-600 hover:text-red-700 cursor-pointer"
+              >
+                View Derrick Stock &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Supply & Logistics -->
+    <section id="global-supply" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <p class="text-xs font-bold uppercase tracking-widest text-red-600">Worldwide Execution</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              Global Supply &amp; Crane Logistics
+            </h2>
+            <p class="text-slate-600 leading-relaxed">
+              From initial equipment sourcing to port dispatch, <strong class="text-slate-900">RohoCranes.com</strong> coordinates the technical and shipping details contractors need to keep project schedules moving across international borders.
+            </p>
+            <div class="p-4 rounded-2xl bg-blue-950 text-white border border-blue-800 space-y-1.5">
+              <p class="text-xs font-bold uppercase tracking-wider text-red-400">Direct Sourcing Desk</p>
+              <p class="text-sm font-semibold">RohoCranes.com &mdash; New &amp; Used Tower Cranes</p>
+              <p class="text-xs text-slate-300">Share your required capacity, jib length, free-standing/climbing height, and target delivery window.</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h3 class="text-base font-bold text-slate-900 mb-2">Worldwide Shipping &amp; Export</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Coordination for container, flat-rack, and breakbulk ocean freight, export packing lists, and destination port planning worldwide.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h3 class="text-base font-bold text-slate-900 mb-2">Inspection &amp; Documentation</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Pre-shipment inspection coordination, photo/video verification, component serial checks, and technical documentation packages.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h3 class="text-base font-bold text-slate-900 mb-2">Mast, Climbing &amp; Tie Configurations</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Matching mast sections, climbing frames, chassis/fixings, and tie-in requirements to your site height and structural plan.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+              <h3 class="text-base font-bold text-slate-900 mb-2">New Builds &amp; Pre-Owned Stock</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Balanced access to factory-new units for long-term fleet standardization and inspected used cranes for cost-effective deployment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Roho -->
+    <section id="why-roho" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-red-600 mb-1.5">The RohoCranes.com Standard</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Why Contractors Work With Roho</h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md">
+            Practical tower crane supply focused on clarity, technical fit, and dependable commercial follow-through.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-blue-950 text-white font-bold text-sm mb-4">01</span>
+            <h3 class="text-base font-bold text-slate-900 mb-1.5">Clear Spec Alignment</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              We focus on real jib lengths, load curves, mast compatibility, and site constraints rather than guesswork.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-red-600 text-white font-bold text-sm mb-4">02</span>
+            <h3 class="text-base font-bold text-slate-900 mb-1.5">New &amp; Used Flexibility</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Compare new crane availability alongside inspected used options to match your project budget and timeline.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-blue-700 text-white font-bold text-sm mb-4">03</span>
+            <h3 class="text-base font-bold text-slate-900 mb-1.5">Export-Ready Execution</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Structured support for international buyers covering documentation, containerization, and port handover.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#091326] text-white font-bold text-sm mb-4">04</span>
+            <h3 class="text-base font-bold text-slate-900 mb-1.5">Direct B2B Response</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Fast, straightforward quotes and availability checks tailored to contractors, rigging teams, and crane rental companies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote & Stock Inquiry Form Section -->
+    <section id="quote" class="py-16 lg:py-24 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- Left Summary Panel -->
+            <div class="lg:col-span-5 bg-[#091326] text-white p-8 sm:p-10 flex flex-col justify-between space-y-8">
+              <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-white p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+                    <img
+                      src="New Logo Large.jpeg"
+                      alt="Roho Cranes Logo"
+                      class="w-full h-full roho-logo-lock"
+                      onerror="window.applyLogoFallback(this)"
+                    />
+                  </div>
+                  <span class="text-xs font-bold uppercase tracking-widest text-red-400">RohoCranes.com Desk</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                  Request a Crane Quote or Stock Check
+                </h2>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  Tell us your crane type, preferred condition, target capacity or reach, and delivery country. Our team will respond with current availability and specifications.
+                </p>
+              </div>
+
+              <div class="space-y-3 text-xs text-slate-300 border-t border-blue-900/70 pt-6">
+                <p><strong class="text-white">Website:</strong> RohoCranes.com</p>
+                <p><strong class="text-white">Equipment:</strong> New &amp; Used Tower Cranes</p>
+                <p><strong class="text-white">Coverage:</strong> Worldwide Supply &amp; Export</p>
+              </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="lg:col-span-7 p-8 sm:p-10">
+              <form id="quote-form" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Full Name *
+                    </label>
+                    <input
+                      id="inq-name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Alex Morgan"
+                      class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                    />
+                  </div>
+                  <div>
+                    <label for="inq-company" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Company *
+                    </label>
+                    <input
+                      id="inq-company"
+                      name="company"
+                      type="text"
+                      required
+                      placeholder="Apex Structural Contractors"
+                      class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inq-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Work Email *
+                    </label>
+                    <input
+                      id="inq-email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="name@company.com"
+                      class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                    />
+                  </div>
+                  <div>
+                    <label for="inq-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Phone / WhatsApp
+                    </label>
+                    <input
+                      id="inq-phone"
+                      name="phone"
+                      type="tel"
+                      placeholder="+1 555 234 5678"
+                      class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label for="inq-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Crane Type
+                    </label>
+                    <select
+                      id="inq-type"
+                      name="craneType"
+                      class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+                    >
+                      <option value="Luffing Jib Tower Crane">Luffing Jib Tower Crane</option>
+                      <option value="Saddle / Hammerhead Tower Crane">Saddle / Hammerhead Tower Crane</option>
+                      <option value="Flat-Top / Topless Tower Crane">Flat-Top / Topless Tower Crane</option>
+                      <option value="Hydraulic Luffing Crane">Hydraulic Luffing Crane</option>
+                      <option value="Derrick / Roof Crane">Derrick / Roof Crane</option>
+                      <option value="Multiple / Custom Fleet Specification">Multiple / Custom Fleet Specification</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="inq-condition" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Condition
+                    </label>
+                    <select
+                      id="inq-condition"
+                      name="condition"
+                      class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 cursor-pointer"
+                    >
+                      <option value="New or Used">New or Used</option>
+                      <option value="New">New</option>
+                      <option value="Used">Used</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="inq-destination" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Destination / Port *
+                    </label>
+                    <input
+                      id="inq-destination"
+                      name="destination"
+                      type="text"
+                      required
+                      placeholder="City / Country or Port"
+                      class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inq-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                    Project Specs, Jib / Height &amp; Timeline
+                  </label>
+                  <textarea
+                    id="inq-notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Share required max load, tip load, jib length, free-standing/climbing height, quantity, or target shipping month..."
+                    class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+                  ></textarea>
+                </div>
+
+                <!-- Validation / Status Message Box -->
+                <div id="form-error" class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700 font-medium"></div>
+                <div id="form-success" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 px-4 py-3.5 text-sm text-emerald-800">
+                  <p class="font-bold">Inquiry recorded for RohoCranes.com</p>
+                  <p id="form-success-detail" class="mt-0.5 text-xs text-emerald-700"></p>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-sm font-bold bg-red-600 hover:bg-red-700 text-white shadow-sm transition-colors cursor-pointer"
+                >
+                  Submit Quote Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#091326] text-slate-300 border-t border-blue-900/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-blue-900/60">
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-white p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src="New Logo Large.jpeg"
+                alt="Roho Cranes Logo"
+                class="w-full h-full roho-logo-lock"
+                onerror="window.applyLogoFallback(this)"
+              />
+            </div>
+            <div>
+              <p class="text-white font-extrabold tracking-tight text-base">ROHO CRANES</p>
+              <p class="text-xs text-blue-300">RohoCranes.com</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Global supply of new and used tower cranes, including luffing jib, saddle hammerhead, flat-top topless, hydraulic luffing, and derrick roof cranes.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-white mb-3">Navigation</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#cranes" class="hover:text-white transition-colors">Cranes Inventory</a></li>
+            <li><a href="#types" class="hover:text-white transition-colors">Crane Types</a></li>
+            <li><a href="#global-supply" class="hover:text-white transition-colors">Global Supply</a></li>
+            <li><a href="#why-roho" class="hover:text-white transition-colors">Why Roho</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-white mb-3">Inquiries</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#quote" onclick="prefillInquiry('Stock Availability Check')" class="hover:text-white transition-colors">Request a Quote</a></li>
+            <li><a href="#quote" onclick="prefillInquiry('Export & Shipping Coordination')" class="hover:text-white transition-colors">Shipping &amp; Export</a></li>
+            <li class="text-xs text-slate-400 pt-1">Domain: RohoCranes.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="copyright-year">2026</span> Roho Cranes (RohoCranes.com). All rights reserved.</p>
+        <p>Specifications and availability subject to confirmation and prior allocation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Quote Modal -->
+  <div
+    id="quote-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="quote-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-xs p-4"
+  >
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-lg w-full p-6 sm:p-7 shadow-2xl space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-white p-0.5 border border-slate-200 flex items-center justify-center overflow-hidden shrink-0">
+            <img
+              src="New Logo Large.jpeg"
+              alt="Roho Cranes Logo"
+              class="w-full h-full roho-logo-lock"
+              onerror="window.applyLogoFallback(this)"
+            />
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-red-600">RohoCranes.com Quick Inquiry</p>
+            <h3 id="quote-modal-title" class="text-xl font-extrabold text-slate-900">Request Crane Specifications</h3>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="closeQuoteModal()"
+          aria-label="Close modal"
+          class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="modal-quote-form" novalidate class="space-y-4">
+        <div>
+          <label for="modal-unit" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+            Selected Crane / Topic
+          </label>
+          <input
+            id="modal-unit"
+            type="text"
+            readonly
+            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-semibold text-slate-800"
+          />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="modal-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+              Your Name *
+            </label>
+            <input
+              id="modal-name"
+              type="text"
+              required
+              placeholder="Jordan Taylor"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
+            />
+          </div>
+          <div>
+            <label for="modal-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+              Work Email *
+            </label>
+            <input
+              id="modal-email"
+              type="email"
+              required
+              placeholder="jordan@company.com"
+              class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="modal-destination" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+            Delivery Destination / Port *
+          </label>
+          <input
+            id="modal-destination"
+            type="text"
+            required
+            placeholder="Country, city, or destination port"
+            class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
+          />
+        </div>
+
+        <div id="modal-error" class="hidden rounded-xl bg-red-50 border border-red-200 px-3.5 py-2.5 text-xs text-red-700 font-medium"></div>
+        <div id="modal-success" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 px-3.5 py-2.5 text-xs text-emerald-800 font-medium"></div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button
+            type="button"
+            onclick="closeQuoteModal()"
+            class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer"
+          >
+            Close
+          </button>
+          <button
+            type="submit"
+            class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-700 text-white cursor-pointer"
+          >
+            Send Inquiry
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Crane Photo Gallery Modal -->
+  <div
+    id="photo-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="photo-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-xs p-4"
+  >
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-7 shadow-2xl space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
+        <div>
+          <p id="photo-modal-category" class="text-xs font-bold uppercase tracking-wider text-red-600">Tower Crane</p>
+          <h3 id="photo-modal-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Crane Photos</h3>
+          <p id="photo-modal-subtitle" class="text-xs text-slate-500 mt-1"></p>
+        </div>
+        <button
+          type="button"
+          onclick="closePhotoModal()"
+          aria-label="Close photo gallery"
+          class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="photo-modal-gallery" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100">
+        <span id="photo-modal-status-note" class="text-xs text-slate-500">Click Request Specs / Quote for full technical documentation.</span>
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="closePhotoModal()"
+            class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer"
+          >
+            Close Photos
+          </button>
+          <button
+            id="photo-modal-quote-btn"
+            type="button"
+            class="px-4 py-2 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-700 text-white transition-colors cursor-pointer"
+          >
+            Request Specs / Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const RAW_CRANE_INVENTORY = [
+      {
+        id: 'PDF-CTL340-2008',
+        model: 'Comedil CTL340 (2008)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2008,
+        maxCapacity: '24 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: 'Comedil CTL340 luffing jib tower crane from stock list with 24 t maximum lifting capacity.',
+        photos: []
+      },
+      {
+        id: 'PDF-CTL400-2009',
+        model: 'Comedil CTL400 (2009)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2009,
+        maxCapacity: '24 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: 'Comedil CTL400 luffing jib tower crane from stock list rated at 24 t maximum capacity.',
+        photos: []
+      },
+      {
+        id: 'PDF-CTL180-2013',
+        model: 'Comedil CTL180 (2013)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2013,
+        maxCapacity: '16 t',
+        tipLoad: '2 t',
+        jibLength: '55 m',
+        availability: 'Export Ready',
+        summary: "55 m luffing jib, 40.45 m free-standing height, basic mast + 8 mast sections, climbing cage, jack & pump (11 x 40' HC).",
+        photos: []
+      },
+      {
+        id: 'PDF-M1280D-2013',
+        model: 'Favco M1280D (2013)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2013,
+        maxCapacity: 'Heavy Luffing',
+        tipLoad: 'On Load Chart',
+        jibLength: '80 m',
+        availability: 'Available for Dispatch',
+        summary: 'Favco M1280D luffing jib crane featuring an 80 m jib length and 60 m free-standing height.',
+        photos: []
+      },
+      {
+        id: 'PDF-MCR295-2019',
+        model: 'Potain MCR295 (2019)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '20 t',
+        tipLoad: '2.7 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 37 m free-standing height, 7 x M619A (5 m) mast sections, climbing cage, jack & pump (9 x 40' HC + 1 x 40' FR).",
+        photos: [
+          {
+            page: 3,
+            caption: 'Potain MCR295 (2019) — Winch, Control Cabinet & Mast Sections',
+            note: 'Stock List Page 3 photo set for Potain MCR295 (2019).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#0f172a"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 3 • ID: PDF-MCR295-2019</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Potain MCR295 (2019) — Luffing Jib</text><rect x="48" y="132" width="175" height="164" rx="10" fill="#334155"/><text x="64" y="218" fill="#e2e8f0" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Hoist Drum &amp; Panel</text><rect x="239" y="132" width="175" height="164" rx="10" fill="#eab308"/><text x="255" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">M619A Mast Sections</text><rect x="430" y="132" width="162" height="164" rx="10" fill="#f59e0b"/><text x="444" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Pivot &amp; Sheave Head</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MCR295-2020',
+        model: 'Potain MCR295 (China-made) (2020)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '20 t',
+        tipLoad: '2.7 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 37 m free-standing height, basic mast 2+8 sections, climbing cage, jack & pump (9 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-MCR295A-2021',
+        model: 'Potain MCR295A (2021)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '20 t',
+        tipLoad: '2.7 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 37 m free-standing height, basic mast 2+8 sections, climbing cage, jack & pump (9 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-MCR225-2012',
+        model: 'Potain MCR225 (2012)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2012,
+        maxCapacity: '14 t',
+        tipLoad: 'On Load Chart',
+        jibLength: '55 m',
+        availability: 'Export Ready',
+        summary: 'Potain MCR225 luffing jib crane with 14 t max capacity, 55 m jib length, and M619 mast section.',
+        photos: []
+      },
+      {
+        id: 'PDF-MCR225A-2021',
+        model: 'Potain MCR225A (China-made) (2021)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '14 t',
+        tipLoad: '2.15 t',
+        jibLength: '55 m',
+        availability: 'Export Ready',
+        summary: "55 m jib, 39 m free-standing height, basic mast 2+8 sections, climbing cage, jack & pump (6 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-MCR225A-2018',
+        model: 'Potain MCR225A (China-made) (2018)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: '14 t',
+        tipLoad: '2.15 t',
+        jibLength: '55 m',
+        availability: 'Export Ready',
+        summary: "55 m jib, 39 m free-standing height, basic mast 2+8 sections, climbing cage, jack & pump (6 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-MR220B-2001',
+        model: 'Potain MR220B (2001)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2001,
+        maxCapacity: '14 t',
+        tipLoad: '3 t',
+        jibLength: '50 m',
+        availability: 'Export Ready',
+        summary: "50 m jib, 39 m free-standing height, L68B2 mast (2+8), climbing cage, jack & pump (6 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-MCH170',
+        model: 'Potain MCH170',
+        category: 'Hydraulic Luffing',
+        condition: 'Used',
+        year: 2016,
+        maxCapacity: 'Luffing Spec',
+        tipLoad: 'On Load Chart',
+        jibLength: '50 m',
+        availability: 'Available for Dispatch',
+        summary: "50 m jib, L68B2 mast section; shipping 5 x 40' HC + 1 x 40' FR (container loading not included).",
+        photos: [
+          {
+            page: 5,
+            caption: 'Potain MCH170 — Slewing Assembly, Drive Motors & Counterweight',
+            note: 'Stock List Page 5 photo set for Potain MCH170.',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#172554" stroke="#ef4444" stroke-width="2"/><text x="48" y="68" fill="#fca5a5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 5 • ID: PDF-MCH170</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Potain MCH170 — Hydraulic Luffing</text><rect x="48" y="132" width="175" height="164" rx="10" fill="#eab308"/><text x="64" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Potain Slewing Platform</text><rect x="239" y="132" width="175" height="164" rx="10" fill="#f59e0b"/><text x="255" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Slewing Motors &amp; Pin</text><rect x="430" y="132" width="162" height="164" rx="10" fill="#94a3b8"/><text x="444" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Ballast &amp; Cabinet Yard</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MR418-TOP',
+        model: 'Potain MR418 (Top Parts Only)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2015,
+        maxCapacity: 'Top Parts Only',
+        tipLoad: '8.3 t',
+        jibLength: '46 m',
+        availability: 'Available for Dispatch',
+        summary: '46 m luffing jib, K849A mast section; top part only (no tower).',
+        photos: []
+      },
+      {
+        id: 'PDF-RTL265-2018',
+        model: 'Raimondi RTL265 (2018)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: 'Luffing Spec',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: '36.7 m free-standing height, 7 x H20 masts, and climbing cage.',
+        photos: []
+      },
+      {
+        id: 'PDF-WOLFF630B-2015',
+        model: 'Wolff 630B (2015)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2015,
+        maxCapacity: 'Luffing Spec',
+        tipLoad: 'On Load Chart',
+        jibLength: '60 m',
+        availability: 'Available for Dispatch',
+        summary: 'Wolffkran 630B luffing jib tower crane with 60 m jib length and 40.5 m free-standing height.',
+        photos: [
+          {
+            page: 5,
+            caption: 'Wolff 630B (2015) — WOLFFKRAN CE Factory Nameplates',
+            note: 'Stock List Page 5 CE data plate photos for Wolff 630B (2015).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#0f172a"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 5 • ID: PDF-WOLFF630B-2015</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Wolff 630B (2015) — CE Plate Set</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#cbd5e1"/><text x="72" y="180" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">WOLFFKRAN • Type: WOLFF 630 B • Year: 2015 • CE</text><text x="72" y="218" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600">Factory-No. 31701705 • WOLFFKRAN GmbH Heilbronn</text><text x="72" y="254" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="14">Includes main CE data plate and secondary nameplate views from Page 5</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-L250-16-2021',
+        model: 'Zoomlion L250-16 (2021)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '16 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: "16 t max capacity, 2.2 x 2.2 x 3.75 m mast sections; shipping 10 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 6,
+            caption: 'Zoomlion L250-16 (2021) — Quality Certificate & Luffing Boom',
+            note: 'Stock List Page 6 photo set for Zoomlion L250-16 (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="2"/><text x="48" y="68" fill="#fca5a5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 6 • ID: PDF-L250-16-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion L250-16 (2021) — Luffing Jib</text><rect x="48" y="132" width="260" height="164" rx="10" fill="#f8fafc"/><text x="66" y="185" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800">QUALITY CERTIFICATE</text><text x="66" y="214" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="13">Type: QTZ250 (L250-16) • 16t</text><rect x="326" y="132" width="266" height="164" rx="10" fill="#eab308"/><text x="346" y="218" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Luffing Boom &amp; Pendant Lines</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-L125-10-2023',
+        model: 'Zoomlion L125-10 (2023)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2023,
+        maxCapacity: '10 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: "10 t max capacity luffing jib tower crane; shipping 6 x 40' HC.",
+        photos: [
+          {
+            page: 6,
+            caption: 'Zoomlion L125-10 (2023) — L125-10RA Specification Plate',
+            note: 'Stock List Page 6 plate photo for Zoomlion L125-10 (2023).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#0f172a"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 6 • ID: PDF-L125-10-2023</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion L125-10 (2023) — Spec Plate</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#e2e8f0"/><text x="72" y="182" fill="#15803d" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION • L125-10RA Tower Crane</text><text x="72" y="220" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Load Chart, Rated Hoisting Moment &amp; Radius Table (Page 6)</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-L630-50-2021',
+        model: 'Zoomlion L630-50 (2021)',
+        category: 'Luffing',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '50 t Class',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Luffing Jib Spec',
+        availability: 'Export Ready',
+        summary: "12+1 mast sections, tie collar, extra mast section and wall frame; 14 x 40' FR (bulk carrier suggested).",
+        photos: [
+          {
+            page: 6,
+            caption: 'Zoomlion L630-50 (2021) — L630-50 Luffing Jib Plate',
+            note: 'Stock List Page 6 plate photo for Zoomlion L630-50 (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#0f172a"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 6 • ID: PDF-L630-50-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion L630-50 (2021) — Spec Plate</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#e2e8f0"/><text x="72" y="182" fill="#15803d" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION • L630-50 Luffing Jib Crane</text><text x="72" y="220" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Radius &amp; Capacity Table • 12+1 Mast Sections &amp; Tie Collar (Page 6)</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-DAHAN-6515-10-2019',
+        model: 'Dahan 6515-10 (2019)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "45 m free-standing height, L46A1 mast sections (1.6 x 1.6 x 3 m); shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 7,
+            caption: 'Dahan 6515-10 (2019) — Jib, Mast & Hoist Yard Photos',
+            note: 'Stock List Page 7 photo set for Dahan 6515-10 (2019).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 7 • ID: PDF-DAHAN-6515-10-2019</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Dahan 6515-10 (2019) — Yard Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">DAHAN • Jib Trusses, L46A1 Mast &amp; Hoist Drum</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Page 7 Stock Yard Inspection Images</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-DAHAN-6015-8-2022',
+        model: 'Dahan 6015-8 (2022)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '60 m Class',
+        availability: 'Export Ready',
+        summary: "8 t max capacity, 45 m free-standing height, L46A1 mast sections; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 7,
+            caption: 'Dahan 6015-8 (2022) — Control Cabinet, Cab & Mast',
+            note: 'Stock List Page 7 photo set for Dahan 6015-8 (2022).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 7 • ID: PDF-DAHAN-6015-8-2022</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Dahan 6015-8 (2022) — Cabinet &amp; Cab</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">DAHAN • Drives, Operator Cab &amp; Mast Sections</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Page 7 Stock Yard Inspection Images</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-DAHAN-6015-8-2020',
+        model: 'Dahan 6015-8 (2020)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 51 m free-standing height, L46A1 mast, two base sections; shipping 6 x 40' HC.",
+        photos: [
+          {
+            page: 7,
+            caption: 'Dahan 6015-8 (2020) — Slewing Mechanism, Cab & Structure',
+            note: 'Stock List Page 7 photo set for Dahan 6015-8 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 7 • ID: PDF-DAHAN-6015-8-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Dahan 6015-8 (2020) — Assembly Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">DAHAN • Slewing Gear, Interior Cab &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Page 7 Stock Yard Inspection Images</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MC230-2019',
+        model: 'Potain MC230 (2019)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '10 t',
+        tipLoad: '2.2 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-MC170-2014',
+        model: 'Potain MC170 (2014)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2014,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 60 m free-standing height, L68B3 mast (2 x 2 x 3 m), telescoping climbing cage included (5 x 40' HC + 1 x 40' FR).",
+        photos: [
+          {
+            page: 10,
+            caption: 'Potain MC170 (2014) — Certificate, Cab, Slewing & Jib',
+            note: 'Stock List Page 10 photo set for Potain MC170 (2014).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 10 • ID: PDF-MC170-2014</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Potain MC170 (2014) — Page 10 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">POTAIN MC170 • Certificate, Slewing Ring, Cab &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 10 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MC110-REFURB',
+        model: 'Potain MC110 (Refurbished)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Refurbished',
+        year: 2016,
+        maxCapacity: '6 t',
+        tipLoad: '1.6 t',
+        jibLength: '55 m',
+        availability: 'Export Ready',
+        summary: "Refurbished Potain MC110 with 55 m jib, 46 m free-standing height, no counterweight; shipping 3 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-MC120-2019',
+        model: 'Potain MC120 (2019)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height, L46A1 mast; shipping 4 x 40' HC.",
+        photos: [
+          {
+            page: 11,
+            caption: 'Potain MC120 (2019) — Slewing Motors, Cab & Jib Sections',
+            note: 'Stock List Page 11 photo set for Potain MC120 (2019).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 11 • ID: PDF-MC120-2019</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Potain MC120 (2019) — Page 11 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">POTAIN MC120 • Slewing Drive, Cab &amp; Jib Trusses</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 11 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MC120-2018',
+        model: 'Potain MC120 (2018)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: '6 t',
+        tipLoad: '1.15 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height, no counterweight; shipping 3 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-MC120B-REFURB',
+        model: 'Potain MC120B (Refurbished)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Refurbished',
+        year: 2018,
+        maxCapacity: '6 t',
+        tipLoad: '1.15 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "Refurbished Potain MC120B with 60 m jib, 45 m free-standing height, no counterweight; shipping 3 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-MC120-2020',
+        model: 'Potain MC120 (2020)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: 'Potain MC120 (2020) tower crane from stock list with nameplate and hoist photos.',
+        photos: [
+          {
+            page: 12,
+            caption: 'Potain MC120 (2020) — Manitowoc Plate & Hoist Assembly',
+            note: 'Stock List Page 12 photo set for Potain MC120 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 12 • ID: PDF-MC120-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Potain MC120 (2020) — Page 12 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">MANITOWOC / POTAIN • Code Plate &amp; Hoist Drum</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 12 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-MC120-2015',
+        model: 'Potain MC120 (2015)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2015,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "Climbing cage (telescope) and fixing angle included; shipping 4 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-LIEBHERR-280ECH-2011',
+        model: 'Liebherr 280 EC-H 12 Litronic (2011)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2011,
+        maxCapacity: '12 t',
+        tipLoad: 'On Load Chart',
+        jibLength: '70 m',
+        availability: 'Available for Dispatch',
+        summary: '70 m jib, 256HC tower sections (130 m height capability), telescopic climbing cage, 4 x anchoring.',
+        photos: []
+      },
+      {
+        id: 'PDF-LIEBHERR-290HC-2004',
+        model: 'Liebherr 290HC (2004)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2004,
+        maxCapacity: '12 t',
+        tipLoad: '3 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 54 m free-standing height, basic mast + 10 sections, climbing cage & jack included (5 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-LIEBHERR-290HC12-2007',
+        model: 'Liebherr 290HC-12 (2007)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2007,
+        maxCapacity: '12 t',
+        tipLoad: '3 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 54 m free-standing height, basic mast + 10 sections, climbing cage & jack included (5 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-LIEBHERR-290HC12-2006',
+        model: 'Liebherr 290HC-12 (2006)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2006,
+        maxCapacity: '12 t',
+        tipLoad: '3 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 54 m free-standing height, basic mast + 10 sections, climbing cage & jack included (5 x 40' HC + 1 x 40' FR).",
+        photos: [
+          {
+            page: 9,
+            caption: 'Liebherr 290HC-12 (2006) — Hoist Motors & Mast Sections',
+            note: 'Stock List Page 9 photo set for Liebherr 290HC-12 (2006).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 9 • ID: PDF-LIEBHERR-290HC12-2006</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Liebherr 290HC-12 (2006) — Page 9 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">290HC-12 • Hoist Drive Motors &amp; Tower Sections</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 9 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-LIEBHERR-290HCE-2008',
+        model: 'Liebherr 290HC-e (2008)',
+        category: 'Saddle / Hammerhead',
+        condition: 'Used',
+        year: 2008,
+        maxCapacity: '12 t',
+        tipLoad: '3 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 54 m free-standing height, basic mast + 10 sections, climbing cage & jack included (5 x 40' HC + 1 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-LIEBHERR-340ECB-2023',
+        model: 'Liebherr 340 EC-B 16 (2023)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2023,
+        maxCapacity: '16 t',
+        tipLoad: 'On Load Chart',
+        jibLength: '78 m',
+        availability: 'Available for Dispatch',
+        summary: "78 m jib, 65 m free-standing height, 256HC tower sections (4.14 m), on chassis, 8,326 hours; 6 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-MCT328-2021',
+        model: 'Potain MCT328 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '16 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Topless Spec',
+        availability: 'Export Ready',
+        summary: "16 t max capacity topless/flat-top crane; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-MCT188-J8-2020',
+        model: 'Potain MCT188 J8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 47.7 m free-standing height, L46A1 mast (1.6 x 1.6 x 3 m); shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-MCT200-2020',
+        model: 'Potain MCT200 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Refurbished',
+        year: 2020,
+        maxCapacity: 'Topless Spec',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Topless Spec',
+        availability: 'Export Ready',
+        summary: 'L68B3 mast (2 basic masts), deep-refurbished hoist with 55 kW winch.',
+        photos: []
+      },
+      {
+        id: 'PDF-MCT200-TIANJIN',
+        model: 'Potain MCT200',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: 'Topless Spec',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Topless Spec',
+        availability: 'Export Ready',
+        summary: 'Potain MCT200 flat-top/topless crane available for port loading.',
+        photos: []
+      },
+      {
+        id: 'PDF-MCT565-2020',
+        model: 'Potain MCT565 (China MCT560) (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: 'Heavy Flat-Top',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Topless Spec',
+        availability: 'Export Ready',
+        summary: 'Potain MCT565 / China MCT560 (2020) heavy flat-top crane from stock list.',
+        photos: []
+      },
+      {
+        id: 'PDF-SCM-6015-8',
+        model: 'SCM 6015-8',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "8 t max capacity, 60 m jib, L46 mast, no internal climbing; shipping 6 x 40' HC.",
+        photos: [
+          {
+            page: 13,
+            caption: 'SCM 6015-8 — Jib Profile, Full Rig & Base Ballast',
+            note: 'Stock List Page 13 photo set for SCM 6015-8.',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="2"/><text x="48" y="68" fill="#fca5a5" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 13 • ID: PDF-SCM-6015-8</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">SCM 6015-8 — Page 13 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#dc2626"/><text x="72" y="205" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">SCM 6015-8 • Flat-Top Jib, Erected View &amp; Ballast</text><text x="72" y="238" fill="#fee2e2" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 13 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-SCM-6515-8-2020',
+        model: 'SCM 6515-8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "8 t max capacity, 65 m jib flat-top crane; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-TIANYUN-6513-8-2021',
+        model: 'Tianyun 6513-8 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '8 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-WOLFF-4517-2009',
+        model: 'Wolff 4517 (2009)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2009,
+        maxCapacity: '6 t',
+        tipLoad: '1.7 t',
+        jibLength: '45 m',
+        availability: 'Available for Dispatch',
+        summary: '45 m jib, 30 m free-standing height, TFS 12LC mast (11.5 m + 4.5 m), KRV 7-32 cross base, ballast & radio controller.',
+        photos: [
+          {
+            page: 13,
+            caption: 'Wolff 4517 (2009) — Photo 1: Red Jib & Industrial Yard View',
+            note: 'PDF Page 13, top photo: view along the red jib overlooking industrial buildings and yard.',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="65%" stop-color="#93c5fd"/><stop offset="100%" stop-color="#cbd5e1"/></linearGradient></defs><rect width="640" height="360" fill="url(#sky1)"/><rect x="0" y="210" width="640" height="150" fill="#64748b"/><rect x="185" y="135" width="165" height="58" rx="4" fill="#334155"/><rect x="370" y="152" width="110" height="44" rx="4" fill="#475569"/><polygon points="0,35 268,95 268,112 0,58" fill="#dc2626"/><line x1="0" y1="46" x2="268" y2="103" stroke="#991b1b" stroke-width="4"/><line x1="65" y1="48" x2="65" y2="70" stroke="#b91c1c" stroke-width="4"/><line x1="135" y1="64" x2="135" y2="86" stroke="#b91c1c" stroke-width="4"/><line x1="205" y1="80" x2="205" y2="101" stroke="#b91c1c" stroke-width="4"/><rect x="0" y="242" width="640" height="18" fill="#1e293b"/><text x="20" y="336" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Wolff 4517 (2009) • Photo 1 of 3 (PDF Page 13 — Red Jib &amp; Yard)</text></svg>')
+          },
+          {
+            page: 13,
+            caption: 'Wolff 4517 (2009) — Photo 2: Full Crane Profile Against Clouds',
+            note: 'PDF Page 13, bottom-left photo: full flat-top tower crane silhouette against blue sky and white clouds.',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="75%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#dbeafe"/></linearGradient></defs><rect width="640" height="360" fill="url(#sky2)"/><ellipse cx="140" cy="315" rx="150" ry="52" fill="#f1f5f9"/><ellipse cx="260" cy="322" rx="170" ry="48" fill="#e2e8f0"/><ellipse cx="420" cy="318" rx="160" ry="44" fill="#f8fafc"/><rect x="272" y="135" width="16" height="225" fill="#1e293b"/><line x1="272" y1="165" x2="288" y2="195" stroke="#475569" stroke-width="3"/><line x1="288" y1="165" x2="272" y2="195" stroke="#475569" stroke-width="3"/><line x1="272" y1="215" x2="288" y2="245" stroke="#475569" stroke-width="3"/><line x1="288" y1="215" x2="272" y2="245" stroke="#475569" stroke-width="3"/><rect x="262" y="120" width="96" height="16" fill="#0f172a"/><rect x="22" y="123" width="240" height="10" fill="#1e293b"/><line x1="45" y1="123" x2="75" y2="133" stroke="#64748b" stroke-width="2"/><line x1="105" y1="123" x2="135" y2="133" stroke="#64748b" stroke-width="2"/><line x1="165" y1="123" x2="195" y2="133" stroke="#64748b" stroke-width="2"/><rect x="358" y="123" width="56" height="14" fill="#334155"/><text x="20" y="336" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Wolff 4517 (2009) • Photo 2 of 3 (PDF Page 13 — Full Crane &amp; Clouds)</text></svg>')
+          },
+          {
+            page: 13,
+            caption: 'Wolff 4517 (2009) — Photo 3: Concrete Ballast Blocks & Access Stairs',
+            note: 'PDF Page 13, bottom-right photo: stacked concrete counterweights, steel access stairs, and mast base.',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><defs><linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient></defs><rect width="640" height="360" fill="url(#sky3)"/><rect x="0" y="255" width="640" height="105" fill="#4d7c0f"/><rect x="442" y="110" width="38" height="125" fill="#64748b"/><rect x="480" y="128" width="38" height="107" fill="#94a3b8"/><rect x="518" y="146" width="38" height="89" fill="#cbd5e1"/><line x1="360" y1="85" x2="442" y2="235" stroke="#94a3b8" stroke-width="6"/><line x1="382" y1="85" x2="464" y2="235" stroke="#cbd5e1" stroke-width="5"/><rect x="556" y="40" width="26" height="195" fill="#dc2626"/><rect x="195" y="218" width="85" height="38" rx="4" fill="#eab308"/><text x="20" y="336" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Wolff 4517 (2009) • Photo 3 of 3 (PDF Page 13 — Ballast &amp; Stairs)</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-XGT1350-64-2024',
+        model: 'XCMG XGT1350-64 (2024)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2024,
+        maxCapacity: '64 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Flat-Top Spec',
+        availability: 'Export Ready',
+        summary: 'Heavy-lift 64 t flat-top tower crane from stock list.',
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-7530-20-2018',
+        model: 'XCMG 7530-20 (2018)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: '20 t',
+        tipLoad: '3 t',
+        jibLength: '75 m',
+        availability: 'Export Ready',
+        summary: "75 m jib, 60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 15,
+            caption: 'XCMG 7530-20 (2018) — Cab, Slewing Frame & Structure',
+            note: 'Stock List Page 15 photo set for XCMG 7530-20 (2018).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 15 • ID: PDF-XCMG-7530-20-2018</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">XCMG 7530-20 (2018) — Page 15 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">XCMG 7530-20 • Operator Cab, Red/Yellow Frame &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 15 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-7026-12-2024',
+        model: 'XCMG 7026-12 (2024)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2024,
+        maxCapacity: '12 t',
+        tipLoad: 'On Load Chart',
+        jibLength: '70 m Class',
+        availability: 'Export Ready',
+        summary: '12 t max capacity tower crane from stock list.',
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6515-10-2022',
+        model: 'XCMG 6515-10 (2022)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 60 m free-standing height, 2 x 2 x 3 m mast sections; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 15,
+            caption: 'XCMG 6515-10 (2022) — Mast Cage, Control Panel & Cab',
+            note: 'Stock List Page 15 photo set for XCMG 6515-10 (2022).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 15 • ID: PDF-XCMG-6515-10-2022</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">XCMG 6515-10 (2022) — Page 15 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">XCMG 6515-10 • Climbing Cage, Drives &amp; Cab</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 15 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-6515-10-2021',
+        model: 'XCMG 6515-10 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "65 m jib, 45 m free-standing height, L68A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6515-10-2020',
+        model: 'XCMG 6515-10 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6515-10-2019',
+        model: 'XCMG 6515-10 (2019)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 16,
+            caption: 'XCMG 6515-10 (2019) — Slewing Ring, Display & Yard Set',
+            note: 'Stock List Page 16 photo set for XCMG 6515-10 (2019).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 16 • ID: PDF-XCMG-6515-10-2019</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">XCMG 6515-10 (2019) — Page 16 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">XCMG 6515-10 • Slewing Gear, Cab Monitor &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 16 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-6515-10S-2021',
+        model: 'XCMG 6515-10S (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6515-10S-2020',
+        model: 'XCMG 6515-10S (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-7018-10-2021',
+        model: 'XCMG 7018-10 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.8 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 60 m free-standing height, L68A1 mast; shipping 6 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 17,
+            caption: 'XCMG 7018-10 (2021) — Erected Crane, Cabinet & Slewing',
+            note: 'Stock List Page 17 photo set for XCMG 7018-10 (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 17 • ID: PDF-XCMG-7018-10-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">XCMG 7018-10 (2021) — Page 17 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">XCMG 7018-10 • Tower Profile, Winch &amp; Control Panel</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 17 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-6012-8-2018',
+        model: 'XCMG 6012-8 (2018)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: '8 t',
+        tipLoad: '1.2 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6013-8-2020',
+        model: 'XCMG 6013-8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 40.5 m free-standing height, 1.6 x 1.6 x 2.8 m mast sections; shipping 6 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-XCMG-6015-8-2020',
+        model: 'XCMG 6015-8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 18,
+            caption: 'XCMG 6015-8 (2020) — Jib Pins, Counterweight & Hoist Drum',
+            note: 'Stock List Page 18 photo set for XCMG 6015-8 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 18 • ID: PDF-XCMG-6015-8-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">XCMG 6015-8 (2020) — Page 18 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">XCMG 6015-8 • Jib Sections, 3.2t Blocks &amp; Winch</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 18 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-XCMG-6015-8S-2020',
+        model: 'XCMG 6015-8S (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.5 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-YONGMAO-7534-18-2018',
+        model: 'Yongmao 7534-18 (STT373) (2018)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2018,
+        maxCapacity: '18 t',
+        tipLoad: '3.4 t Class',
+        jibLength: '75 m Class',
+        availability: 'Export Ready',
+        summary: '62 m free-standing height, L69 mast section.',
+        photos: [
+          {
+            page: 18,
+            caption: 'Yongmao 7534-18 (STT373) (2018) — Dual Cabs & Blue Structure',
+            note: 'Stock List Page 18 photo set for Yongmao 7534-18 (STT373) (2018).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 18 • ID: PDF-YONGMAO-7534-18-2018</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Yongmao 7534-18 (2018) — Page 18 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#2563eb"/><text x="72" y="205" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">YONGMAO STT373 • Cabs, Blue Frame &amp; Slewing Drive</text><text x="72" y="238" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 18 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-YONGMAO-6515-10-2021',
+        model: 'Yongmao 6515-10 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "45 m free-standing height, L46A1 mast section; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-YONGMAO-STT200A-2021',
+        model: 'Yongmao STT200A (7015-10) (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '70 m Class',
+        availability: 'Export Ready',
+        summary: '10 t max capacity, L68B2 mast section.',
+        photos: [
+          {
+            page: 19,
+            caption: 'Yongmao STT200A (7015-10) (2021) — Mast & Ladder Sections',
+            note: 'Stock List Page 19 photo set for Yongmao STT200A (7015-10) (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 19 • ID: PDF-YONGMAO-STT200A-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Yongmao STT200A (2021) — Page 19 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">YONGMAO STT200A • L68B2 Mast &amp; Cage Sections</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 19 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-T1200-64',
+        model: 'Zoomlion T1200-64 (Brand New)',
+        category: 'Flat-Top / Topless',
+        condition: 'New',
+        year: 2025,
+        maxCapacity: '64 t',
+        tipLoad: 'On Load Chart',
+        jibLength: 'Full Jib Spec',
+        availability: 'Export Ready',
+        summary: "Brand new flat-top crane with full jib, climbing cage, and foundation anchors (10 x 40' HC + 2 x 40' FR).",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-T7530-20-2017',
+        model: 'Zoomlion T7530-20 (2017)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2017,
+        maxCapacity: '20 t',
+        tipLoad: '3 t',
+        jibLength: '75 m Class',
+        availability: 'Export Ready',
+        summary: "60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-7527-16-2021',
+        model: 'Zoomlion 7527-16 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '16 t',
+        tipLoad: '2.7 t Class',
+        jibLength: '75 m',
+        availability: 'Export Ready',
+        summary: "75 m jib, K mast; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-7527-16-2020',
+        model: 'Zoomlion 7527-16 (2020) (Refurbished)',
+        category: 'Flat-Top / Topless',
+        condition: 'Refurbished',
+        year: 2020,
+        maxCapacity: '16 t',
+        tipLoad: '2.7 t',
+        jibLength: '75 m',
+        availability: 'Export Ready',
+        summary: "Refurbished unit with 75 m jib, 60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 20,
+            caption: 'Zoomlion 7527-16 (2020) — Cab, Control Panel & Hoist Plate',
+            note: 'Stock List Page 20 photo set for Zoomlion 7527-16 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 20 • ID: PDF-ZOOMLION-7527-16-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion 7527-16 (2020) — Page 20 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION • Operator Cab, VFD Panel &amp; Winch Plate</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 20 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-T7525-16D-2019',
+        model: 'Zoomlion T7525-16D (2019)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '16 t',
+        tipLoad: '2.5 t',
+        jibLength: '75 m',
+        availability: 'Export Ready',
+        summary: "75 m jib, 60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 20,
+            caption: 'Zoomlion T7525-16D (2019) — T7525-16D Load Chart & Jib',
+            note: 'Stock List Page 20 photo set for Zoomlion T7525-16D (2019).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 20 • ID: PDF-ZOOMLION-T7525-16D-2019</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion T7525-16D (2019) — Page 20 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">T7525-16D • Spec Plate, Jib Section &amp; Hoist Drum</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 20 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-W350-16T-2020',
+        model: 'Zoomlion W350-16T (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '16 t',
+        tipLoad: '2.2 t',
+        jibLength: '80 m',
+        availability: 'Export Ready',
+        summary: "80 m jib, 62 m free-standing height, 2.2 x 2.2 x 3 m mast sections; shipping 6 x 40' HC + 2 x 40' FR.",
+        photos: [
+          {
+            page: 20,
+            caption: 'Zoomlion W350-16T (2020) — W350-16T Plate & Tower Mast',
+            note: 'Stock List Page 20 photo set for Zoomlion W350-16T (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 20 • ID: PDF-ZOOMLION-W350-16T-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion W350-16T (2020) — Page 20 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">W350-16T • Load Chart Plate, Mast &amp; Hoist Drum</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 20 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-R275-12-2022',
+        model: 'Zoomlion R275-12 (2022)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '12 t',
+        tipLoad: '2.7 t',
+        jibLength: 'Flat-Top Spec',
+        availability: 'Export Ready',
+        summary: "70 m free-standing height; shipping 8 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 21,
+            caption: 'Zoomlion R275-12 (2022) — Jib, Platforms & Anchors',
+            note: 'Stock List Page 21 photo set for Zoomlion R275-12 (2022).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#84cc16" stroke-width="2"/><text x="48" y="68" fill="#bef264" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 21 • ID: PDF-ZOOMLION-R275-12-2022</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion R275-12 (2022) — Page 21 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#84cc16"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION R275-12 • Jib Sections, Walkways &amp; Anchors</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 21 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-T7020-12E-2019',
+        model: 'Zoomlion T7020-12E (2019)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2019,
+        maxCapacity: '12 t',
+        tipLoad: '2 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 60 m free-standing height, L68 mast; shipping 6 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-WA7025-12-2022',
+        model: 'Zoomlion WA7025-12 (2022)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '12 t',
+        tipLoad: '2.5 t Class',
+        jibLength: '70 m Class',
+        availability: 'Export Ready',
+        summary: '12 t max capacity tower crane from stock list.',
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-WA7025-12E-2024',
+        model: 'Zoomlion WA7025-12E (2024) (New, Unused)',
+        category: 'Flat-Top / Topless',
+        condition: 'New',
+        year: 2024,
+        maxCapacity: '12 t',
+        tipLoad: '2.5 t Class',
+        jibLength: '70 m Class',
+        availability: 'Export Ready',
+        summary: "New, unused unit with climbing cage (telescope) included, no counterweights; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 22,
+            caption: 'Zoomlion WA7025-12E (2024) — Stacked Mast & Slewing Frame',
+            note: 'Stock List Page 22 photo set for Zoomlion WA7025-12E (2024).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 22 • ID: PDF-ZOOMLION-WA7025-12E-2024</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion WA7025-12E (2024) — Page 22 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">WA7025-12E (2024) • Bundled Mast &amp; Slewing Unit</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 22 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-WA7025-12E-2023',
+        model: 'Zoomlion WA7025-12E (2023)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2023,
+        maxCapacity: '12 t',
+        tipLoad: '2.5 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-WA7025-12E-2022',
+        model: 'Zoomlion WA7025-12E (2022)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '12 t',
+        tipLoad: '2.5 t',
+        jibLength: '70 m',
+        availability: 'Available for Dispatch',
+        summary: "70 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-6515-10E-2020',
+        model: 'Zoomlion 6515-10E (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Available for Dispatch',
+        summary: "65 m jib, 60 m free-standing height, L68B1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 23,
+            caption: 'Zoomlion 6515-10E (2020) — T6515-10E Plate & Slewing Cab',
+            note: 'Stock List Page 23 photo set for Zoomlion 6515-10E (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 23 • ID: PDF-ZOOMLION-6515-10E-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion 6515-10E (2020) — Page 23 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION • Spec Plate, Cab &amp; Slewing Platform</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 23 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-7015-10-2016',
+        model: 'Zoomlion 7015-10 (2016)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2016,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '70 m',
+        availability: 'Export Ready',
+        summary: "70 m jib, 60 m free-standing height, L68A1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-T6515-10E-2020',
+        model: 'Zoomlion T6515-10E (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-T6520-10-2020',
+        model: 'Zoomlion T6520-10 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '2 t',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "60 m free-standing height, 2 x 2 x 3 m mast sections, internal climbing (frame on request); 5 x 40' HC + 1 x 40' FR.",
+        photos: [
+          {
+            page: 24,
+            caption: 'Zoomlion T6520-10 (2020) — T6520-10E Plate & Jib Yard',
+            note: 'Stock List Page 24 photo set for Zoomlion T6520-10 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 24 • ID: PDF-ZOOMLION-T6520-10-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion T6520-10 (2020) — Page 24 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">QTZ200 (T6520-10E) • Load Table, Jib &amp; Slewing</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 24 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-T6520-10E-2021',
+        model: 'Zoomlion T6520-10E (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '2 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, 60 m free-standing height, L68A1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-W6515-10-2020',
+        model: 'Zoomlion W6515-10 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-W6515-10F-2020',
+        model: 'Zoomlion W6515-10F (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m Class',
+        availability: 'Export Ready',
+        summary: "45 m free-standing height, L46 mast sections (1.6 x 1.6 x 3 m); shipping 6 x 40' HC.",
+        photos: [
+          {
+            page: 25,
+            caption: 'Zoomlion W6515-10F (2020) — Mast Bundles, Cab & Jib',
+            note: 'Stock List Page 25 photo set for Zoomlion W6515-10F (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 25 • ID: PDF-ZOOMLION-W6515-10F-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion W6515-10F (2020) — Page 25 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION W6515-10F • L46 Mast, Cab &amp; Jib Sections</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 25 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-WA7015-10-2021',
+        model: 'Zoomlion WA7015-10 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '10 t',
+        tipLoad: '1.5 t Class',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "65 m jib, L68B1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+        photos: []
+      },
+      {
+        id: 'PDF-ZOOMLION-6013-8F-2020',
+        model: 'Zoomlion 6013-8F (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height, L46 mast; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 25,
+            caption: 'Zoomlion 6013-8F (2020) — Jib Sections & Ballast Yard',
+            note: 'Stock List Page 25 photo set for Zoomlion 6013-8F (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 25 • ID: PDF-ZOOMLION-6013-8F-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion 6013-8F (2020) — Page 25 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION 6013-8F • Jib Trusses, Anchors &amp; Ballast</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 25 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-W6013-8-2020',
+        model: 'Zoomlion W6013-8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 26,
+            caption: 'Zoomlion W6013-8 (2020) — Climbing Cage, Cab & Jib',
+            note: 'Stock List Page 26 photo set for Zoomlion W6013-8 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 26 • ID: PDF-ZOOMLION-W6013-8-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion W6013-8 (2020) — Page 26 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION W6013-8 • Cage, Operator Seat &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 26 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-W6017-8-2020',
+        model: 'Zoomlion W6017-8 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '8 t',
+        tipLoad: '1.7 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height, L46 mast; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 26,
+            caption: 'Zoomlion W6017-8 (2020) — Cab Joystick View & Jib',
+            note: 'Stock List Page 26 photo set for Zoomlion W6017-8 (2020).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 26 • ID: PDF-ZOOMLION-W6017-8-2020</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion W6017-8 (2020) — Page 26 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#f59e0b"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION W6017-8 • Cab Controls, Walkway &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 26 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-WA6013-6-2021',
+        model: 'Zoomlion WA6013-6 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t Class',
+        jibLength: '60 m Class',
+        availability: 'Export Ready',
+        summary: "6 t max capacity, 40.5 m free-standing height; shipping 6 x 40' HC.",
+        photos: [
+          {
+            page: 26,
+            caption: 'Zoomlion WA6013-6 (2021) — Slewing Cab, Jib & Plate',
+            note: 'Stock List Page 26 photo set for Zoomlion WA6013-6 (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 26 • ID: PDF-ZOOMLION-WA6013-6-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion WA6013-6 (2021) — Page 26 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZOOMLION WA6013-6 • Slewing Cab, Jib &amp; Spec Plate</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 26 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZOOMLION-WA6013-6F-2021',
+        model: 'Zoomlion WA6013-6F (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "60 m jib, 45 m free-standing height, L46A1 mast; shipping 4 x 40' HC.",
+        photos: [
+          {
+            page: 27,
+            caption: 'Zoomlion WA6013-6F (2021) — Control Cabinet & Jib Section',
+            note: 'Stock List Page 27 photo set for Zoomlion WA6013-6F (2021).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#eab308" stroke-width="2"/><text x="48" y="68" fill="#fde047" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 27 • ID: PDF-ZOOMLION-WA6013-6F-2021</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">Zoomlion WA6013-6F (2021) — Page 27 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#eab308"/><text x="72" y="205" fill="#0f172a" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">WA6013-6F (2021) • Control Cabinet Plate &amp; Jib</text><text x="72" y="238" fill="#1e293b" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 27 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZTM-7525-16-2020',
+        model: 'ZTM 7525-16 (2020)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2020,
+        maxCapacity: '16 t',
+        tipLoad: '2.5 t Class',
+        jibLength: '75 m',
+        availability: 'Export Ready',
+        summary: '16 t max capacity, 75 m jib length tower crane from stock list.',
+        photos: []
+      },
+      {
+        id: 'PDF-ZTM-6013-6-2022',
+        model: 'ZTM 6013-6 (2022)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2022,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "Flat-top crane with 60 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: [
+          {
+            page: 27,
+            caption: 'ZTM 6013-6 (2022) — Slewing Assembly, Chassis & Cab',
+            note: 'Stock List Page 27 photo set for ZTM 6013-6 (2022).',
+            src: 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#091326"/><rect x="24" y="24" width="592" height="312" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/><text x="48" y="68" fill="#93c5fd" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">PDF PAGE 27 • ID: PDF-ZTM-6013-6-2022</text><text x="48" y="106" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">ZTM 6013-6 (2022) — Page 27 Photos</text><rect x="48" y="132" width="544" height="164" rx="10" fill="#2563eb"/><text x="72" y="205" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">ZTM 6013-6 • Slewing Drive, Chassis &amp; Cab</text><text x="72" y="238" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Stock List Page 27 Inspection Set</text></svg>')
+          }
+        ]
+      },
+      {
+        id: 'PDF-ZTM-6013-6-2021',
+        model: 'ZTM 6013-6 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '6 t',
+        tipLoad: '1.3 t',
+        jibLength: '60 m',
+        availability: 'Export Ready',
+        summary: "Flat-top crane with 60 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      },
+      {
+        id: 'PDF-6513-8-2021',
+        model: '6513-8 (2021)',
+        category: 'Flat-Top / Topless',
+        condition: 'Used',
+        year: 2021,
+        maxCapacity: '8 t',
+        tipLoad: '1.3 t',
+        jibLength: '65 m',
+        availability: 'Export Ready',
+        summary: "8 t max capacity, 1.3 t tip capacity, 65 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+        photos: []
+      }
+    ];
+    function getThaiYearPrefix() {
+      // Thai Buddhist Era (BE) is Gregorian year + 543 (e.g., 2026 -> 2569 -> "69")
+      const thaiYear = new Date().getFullYear() + 543;
+      return String(thaiYear).slice(-2);
+    }
+
+    function formatFiveDigitThaiId(thaiPrefix, sequenceNumber) {
+      // Total length is always 5 digits: 2-digit Thai year prefix + 3-digit sequence (e.g., "69" + "001" = "69001")
+      const seqStr = String(sequenceNumber).padStart(3, '0').slice(-3);
+      return `${thaiPrefix}${seqStr}`;
+    }
+
+    const thaiYearPrefix = getThaiYearPrefix();
+    const CRANE_INVENTORY = RAW_CRANE_INVENTORY.map((crane, index) => ({
+      ...crane,
+      id: formatFiveDigitThaiId(thaiYearPrefix, index + 1),
+      photos: Array.isArray(crane.photos) ? crane.photos : []
+    }));
+
+    let activeCategory = 'All';
+    let activeBrand = 'All';
+    let activeCapacity = 'All';
+    let activeTipLoad = 'All';
+    let activeJib = 'All';
+    let activeAvailability = 'All';
+
+    function normalizeCategoryLabel(rawCat) {
+      const cleaned = String(rawCat || 'All').replace(/\s+/g, ' ').trim();
+      const lower = cleaned.toLowerCase();
+      if (!lower || lower === 'all') return 'All';
+      if (lower === 'luffing' || lower === 'luffing jib') return 'Luffing';
+      if (lower.includes('saddle') || lower.includes('hammerhead')) return 'Saddle / Hammerhead';
+      if (lower.includes('flat-top') || lower.includes('topless')) return 'Flat-Top / Topless';
+      if (lower.includes('hydraulic')) return 'Hydraulic Luffing';
+      if (lower.includes('derrick') || lower.includes('roof')) return 'Derrick / Roof Crane';
+      return cleaned;
+    }
+
+    function inferCraneBrand(modelName) {
+      const text = String(modelName || '').trim();
+      const firstToken = text.split(/\s+/)[0] || 'Other';
+      if (/^comédil|comedil$/i.test(firstToken)) return 'Comedil';
+      if (/^favco$/i.test(firstToken)) return 'Favco';
+      if (/^potain$/i.test(firstToken)) return 'Potain';
+      if (/^raimondi$/i.test(firstToken)) return 'Raimondi';
+      if (/^wolff$/i.test(firstToken)) return 'Wolff';
+      if (/^zoomlion$/i.test(firstToken)) return 'Zoomlion';
+      if (/^dahan$/i.test(firstToken)) return 'Dahan';
+      if (/^liebherr$/i.test(firstToken)) return 'Liebherr';
+      if (/^scm$/i.test(firstToken)) return 'SCM';
+      if (/^tianyun$/i.test(firstToken)) return 'Tianyun';
+      if (/^xcmg$/i.test(firstToken)) return 'XCMG';
+      if (/^yongmao$/i.test(firstToken)) return 'Yongmao';
+      if (/^ztm$/i.test(firstToken)) return 'ZTM';
+      return firstToken;
+    }
+
+    function populateSelectOptions(selectId, values, allLabel) {
+      const selectEl = document.getElementById(selectId);
+      if (!selectEl) return;
+      const previousValue = selectEl.value || 'All';
+      const uniqueValues = Array.from(new Set(values.filter(Boolean)));
+      selectEl.innerHTML =
+        `<option value="All">${allLabel}</option>` +
+        uniqueValues
+          .map((val) => `<option value="${String(val).replace(/"/g, '&quot;')}">${val}</option>`)
+          .join('');
+      if (uniqueValues.includes(previousValue)) {
+        selectEl.value = previousValue;
+      } else {
+        selectEl.value = 'All';
+      }
+    }
+
+    function populateFieldFilters() {
+      populateSelectOptions(
+        'brand-filter',
+        CRANE_INVENTORY.map((item) => inferCraneBrand(item.model)),
+        'All Brands'
+      );
+      populateSelectOptions(
+        'capacity-filter',
+        CRANE_INVENTORY.map((item) => item.maxCapacity),
+        'All Capacities'
+      );
+      populateSelectOptions(
+        'tipload-filter',
+        CRANE_INVENTORY.map((item) => item.tipLoad),
+        'All Tip Loads'
+      );
+      populateSelectOptions(
+        'jib-filter',
+        CRANE_INVENTORY.map((item) => item.jibLength),
+        'All Jib / Boom'
+      );
+      populateSelectOptions(
+        'availability-filter',
+        CRANE_INVENTORY.map((item) => item.availability),
+        'All Availability'
+      );
+    }
+
+    function renderInventory() {
+      const grid = document.getElementById('inventory-grid');
+      const emptyState = document.getElementById('inventory-empty');
+      const countBadge = document.getElementById('inventory-count');
+
+      const currentCategory = normalizeCategoryLabel(activeCategory);
+
+      const filtered = CRANE_INVENTORY.filter((item) => {
+        const itemCategory = normalizeCategoryLabel(item.category);
+        const matchesCategory = currentCategory === 'All' || itemCategory === currentCategory;
+        const matchesBrand = activeBrand === 'All' || inferCraneBrand(item.model) === activeBrand;
+        const matchesCapacity = activeCapacity === 'All' || item.maxCapacity === activeCapacity;
+        const matchesTipLoad = activeTipLoad === 'All' || item.tipLoad === activeTipLoad;
+        const matchesJib = activeJib === 'All' || item.jibLength === activeJib;
+        const matchesAvailability = activeAvailability === 'All' || item.availability === activeAvailability;
+        return (
+          matchesCategory &&
+          matchesBrand &&
+          matchesCapacity &&
+          matchesTipLoad &&
+          matchesJib &&
+          matchesAvailability
+        );
+      });
+
+      countBadge.textContent =
+        currentCategory === 'All'
+          ? `Showing ${filtered.length} ${filtered.length === 1 ? 'crane' : 'cranes'}`
+          : `Showing ${filtered.length} ${currentCategory} ${filtered.length === 1 ? 'crane' : 'cranes'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered
+        .map((crane) => {
+          const badgeStyle =
+            crane.condition === 'New'
+              ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+              : crane.condition === 'Refurbished'
+              ? 'bg-amber-50 text-amber-800 border-amber-200'
+              : 'bg-blue-50 text-blue-700 border-blue-200';
+
+          const hasPhotos = Array.isArray(crane.photos) && crane.photos.length > 0;
+          const photoHint = hasPhotos
+            ? `<span class="inline-block ml-1 text-xs font-semibold text-blue-700 underline">View Photos (${crane.photos.length})</span>`
+            : `<span class="inline-block ml-1 text-xs font-semibold text-slate-500 underline">Photos on Request</span>`;
+
+          return `
+            <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:shadow-md hover:border-blue-300 transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-xs font-bold uppercase tracking-wider text-red-600">${crane.category}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeStyle}">
+                    ${crane.condition} &bull; ${crane.year}
+                  </span>
+                </div>
+
+                <div class="mb-2.5">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                    ID #${crane.id}
+                  </span>
+                </div>
+
+                <div class="flex items-center gap-2.5 mb-2">
+                  <span class="w-7 h-7 rounded-full bg-white p-0.5 flex items-center justify-center border border-slate-200 overflow-hidden shrink-0">
+                    <img
+                      src="New Logo Large.jpeg"
+                      alt="Roho Cranes Logo"
+                      class="w-full h-full roho-logo-lock"
+                      onerror="window.applyLogoFallback(this)"
+                    />
+                  </span>
+                  <h3 class="text-lg font-bold text-slate-900">
+                    <button
+                      type="button"
+                      onclick="openPhotoModal('${crane.id}')"
+                      class="text-left text-slate-900 hover:text-blue-700 underline decoration-blue-300 underline-offset-4 transition-colors cursor-pointer"
+                    >
+                      ${crane.model}
+                    </button>
+                  </h3>
+                </div>
+
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                  <button
+                    type="button"
+                    onclick="openPhotoModal('${crane.id}')"
+                    class="text-left text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+                  >
+                    ${crane.summary}
+                    ${photoHint}
+                  </button>
+                </p>
+
+                <dl class="grid grid-cols-2 gap-2.5 text-xs bg-slate-50 rounded-xl p-3.5 border border-slate-100 mb-5">
+                  <div>
+                    <dt class="text-slate-400 font-medium">Max Capacity</dt>
+                    <dd class="text-slate-900 font-semibold mt-0.5">${crane.maxCapacity}</dd>
+                  </div>
+                  <div>
+                    <dt class="text-slate-400 font-medium">Tip Load</dt>
+                    <dd class="text-slate-900 font-semibold mt-0.5">${crane.tipLoad}</dd>
+                  </div>
+                  <div>
+                    <dt class="text-slate-400 font-medium">Jib / Boom</dt>
+                    <dd class="text-slate-900 font-semibold mt-0.5">${crane.jibLength}</dd>
+                  </div>
+                  <div>
+                    <dt class="text-slate-400 font-medium">Availability</dt>
+                    <dd class="text-slate-900 font-semibold mt-0.5">${crane.availability}</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <button
+                type="button"
+                onclick="handleCardQuote('${crane.model.replace(/'/g, "\\'")}', '${crane.category.replace(/'/g, "\\'")}', '${crane.condition}')"
+                class="w-full py-2.5 px-4 rounded-xl text-sm font-semibold bg-[#091326] hover:bg-red-600 text-white transition-colors cursor-pointer"
+              >
+                Request Specs / Quote
+              </button>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    function setActiveCategoryTab(category) {
+      activeCategory = normalizeCategoryLabel(category);
+      document.querySelectorAll('.category-tab').forEach((tab) => {
+        const tabCategory = normalizeCategoryLabel(
+          tab.getAttribute('data-category') || tab.textContent
+        );
+        const isSelected = tabCategory === activeCategory;
+        tab.classList.toggle('active-tab', isSelected);
+        if (isSelected) {
+          tab.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+          tab.classList.add('bg-[#091326]', 'text-white');
+        } else {
+          tab.classList.remove('bg-[#091326]', 'text-white');
+          tab.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+        }
+      });
+      renderInventory();
+    }
+
+    function resetInventoryFilters() {
+      activeCategory = 'All';
+      activeBrand = 'All';
+      activeCapacity = 'All';
+      activeTipLoad = 'All';
+      activeJib = 'All';
+      activeAvailability = 'All';
+
+      ['brand-filter', 'capacity-filter', 'tipload-filter', 'jib-filter', 'availability-filter'].forEach(
+        (selectId) => {
+          const el = document.getElementById(selectId);
+          if (el) el.value = 'All';
+        }
+      );
+
+      setActiveCategoryTab('All');
+    }
+
+    function handleFilterChange(filterKey, value) {
+      const selectedValue = value || 'All';
+      if (filterKey === 'brand') activeBrand = selectedValue;
+      if (filterKey === 'capacity') activeCapacity = selectedValue;
+      if (filterKey === 'tipload') activeTipLoad = selectedValue;
+      if (filterKey === 'jib') activeJib = selectedValue;
+      if (filterKey === 'availability') activeAvailability = selectedValue;
+      renderInventory();
+    }
+    function initRohoInventoryApp() {
+      if (window.__rohoInventoryInitialized) return;
+      window.__rohoInventoryInitialized = true;
+
+      const copyrightEl = document.getElementById('copyright-year');
+      if (copyrightEl) {
+        copyrightEl.textContent = new Date().getFullYear();
+      }
+
+      populateFieldFilters();
+      setActiveCategoryTab(activeCategory);
+      syncPinnedHeaderOffset();
+      window.addEventListener('resize', syncPinnedHeaderOffset);
+
+      // Mobile menu toggle button
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      if (mobileMenuBtn && !mobileMenuBtn.dataset.bound) {
+        mobileMenuBtn.dataset.bound = 'true';
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      // Main quote form submission handler
+      const quoteForm = document.getElementById('quote-form');
+      if (quoteForm && !quoteForm.dataset.bound) {
+        quoteForm.dataset.bound = 'true';
+        quoteForm.addEventListener('submit', handleMainQuoteSubmit);
+      }
+
+      // Quick modal quote form submission handler
+      const modalQuoteForm = document.getElementById('modal-quote-form');
+      if (modalQuoteForm && !modalQuoteForm.dataset.bound) {
+        modalQuoteForm.dataset.bound = 'true';
+        modalQuoteForm.addEventListener('submit', handleModalQuoteSubmit);
+      }
+
+      // Close modals on Escape key or backdrop click
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          closeQuoteModal();
+          closePhotoModal();
+          closeMobileMenu();
+        }
+      });
+
+      ['quote-modal', 'photo-modal'].forEach((modalId) => {
+        const modalEl = document.getElementById(modalId);
+        if (modalEl && !modalEl.dataset.backdropBound) {
+          modalEl.dataset.backdropBound = 'true';
+          modalEl.addEventListener('click', (event) => {
+            if (event.target === modalEl) {
+              if (modalId === 'quote-modal') closeQuoteModal();
+              if (modalId === 'photo-modal') closePhotoModal();
+            }
+          });
+        }
+      });
+
+      // Attach direct click listeners to every category filter button
+      document.querySelectorAll('.category-tab').forEach((tab) => {
+        if (tab.dataset.filterBound === 'true') return;
+        tab.dataset.filterBound = 'true';
+        tab.addEventListener('click', (event) => {
+          event.preventDefault();
+          const selectedCategory = tab.getAttribute('data-category') || tab.textContent || 'All';
+          setActiveCategoryTab(selectedCategory);
+        });
+      });
+
+      // Fallback event delegation for category tabs
+      if (!window.__rohoCategoryDelegationBound) {
+        window.__rohoCategoryDelegationBound = true;
+        document.addEventListener('click', (event) => {
+          const tabBtn = event.target.closest('.category-tab');
+          if (tabBtn) {
+            event.preventDefault();
+            const selectedCategory = tabBtn.getAttribute('data-category') || tabBtn.textContent || 'All';
+            setActiveCategoryTab(selectedCategory);
+          }
+        });
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initRohoInventoryApp);
+    } else {
+      initRohoInventoryApp();
+    }
+
+    window.filterByCategoryAndScroll = function filterByCategoryAndScroll(category) {
+      setActiveCategoryTab(category);
+      const section = document.getElementById('cranes');
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+
+    function mapCategoryToSelectValue(category) {
+      const mapping = {
+        'Luffing': 'Luffing Jib Tower Crane',
+        'Saddle / Hammerhead': 'Saddle / Hammerhead Tower Crane',
+        'Flat-Top / Topless': 'Flat-Top / Topless Tower Crane',
+        'Hydraulic Luffing': 'Hydraulic Luffing Crane',
+        'Derrick / Roof Crane': 'Derrick / Roof Crane'
+      };
+      return mapping[category] || 'Multiple / Custom Fleet Specification';
+    }
+
+    function handleCardQuote(modelName, category, condition) {
+      const typeSelect = document.getElementById('inq-type');
+      const condSelect = document.getElementById('inq-condition');
+      const notesField = document.getElementById('inq-notes');
+
+      if (typeSelect) {
+        typeSelect.value = mapCategoryToSelectValue(category);
+      }
+      if (condSelect) {
+        condSelect.value = condition === 'New' ? 'New' : 'Used';
+      }
+      if (notesField) {
+        notesField.value = `Interested in ${modelName} (${condition}, ${category}). Please share full specifications, load chart, and availability.`;
+      }
+
+      openQuoteModal(`${modelName} (${condition})`);
+    }
+
+    function prefillInquiry(topicText) {
+      const notesField = document.getElementById('inq-notes');
+      if (notesField && !notesField.value.trim()) {
+        notesField.value = `Inquiry regarding: ${topicText}`;
+      }
+    }
+
+    function openQuoteModal(unitLabel) {
+      const modal = document.getElementById('quote-modal');
+      const unitInput = document.getElementById('modal-unit');
+      const modalSuccess = document.getElementById('modal-success');
+      const modalError = document.getElementById('modal-error');
+
+      if (unitInput) {
+        unitInput.value = unitLabel || 'General Fleet Inquiry';
+      }
+      if (modalSuccess) modalSuccess.classList.add('hidden');
+      if (modalError) modalError.classList.add('hidden');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQuoteModal() {
+      const modal = document.getElementById('quote-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function openPhotoModal(craneId) {
+      const crane = CRANE_INVENTORY.find((item) => String(item.id) === String(craneId));
+      if (!crane) return;
+
+      const modal = document.getElementById('photo-modal');
+      const titleEl = document.getElementById('photo-modal-title');
+      const categoryEl = document.getElementById('photo-modal-category');
+      const subtitleEl = document.getElementById('photo-modal-subtitle');
+      const galleryEl = document.getElementById('photo-modal-gallery');
+      const statusNoteEl = document.getElementById('photo-modal-status-note');
+      const quoteBtn = document.getElementById('photo-modal-quote-btn');
+
+      categoryEl.textContent = `${crane.category} • ID #${crane.id}`;
+      titleEl.textContent = crane.model;
+      subtitleEl.textContent = `Unique ID #${crane.id} • ${crane.condition} • ${crane.year} • ${crane.maxCapacity} • ${crane.jibLength}`;
+
+      const photos = Array.isArray(crane.photos) ? crane.photos : [];
+      if (photos.length > 0) {
+        statusNoteEl.textContent = `ID #${crane.id} — ${photos.length} ${photos.length === 1 ? 'photo' : 'photos'} allocated from Used_Tower_Cranes_Stock_List_3.pdf (illustrated inspection views).`;
+        galleryEl.innerHTML = photos
+          .map(
+            (photo, index) => `
+              <figure class="sm:col-span-2 rounded-xl border border-slate-200 bg-slate-50 overflow-hidden shadow-2xs">
+                <div class="bg-slate-900/5 p-3 flex items-center justify-center">
+                  <img
+                    src="${photo.src}"
+                    alt="${photo.caption} (ID #${crane.id})"
+                    loading="lazy"
+                    class="w-full max-h-80 object-contain rounded-lg bg-white"
+                  />
+                </div>
+                <figcaption class="px-4 py-3 border-t border-slate-200 bg-white">
+                  <div class="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider text-red-600">
+                    <span>Photo ${index + 1} of ${photos.length} • ID #${crane.id}</span>
+                    <span>${photo.page ? `PDF Page ${photo.page}` : `ID #${crane.id}`}</span>
+                  </div>
+                  <p class="text-xs font-semibold text-slate-900 mt-1">${photo.caption}</p>
+                  ${photo.note ? `<p class="text-[11px] text-slate-500 mt-0.5">${photo.note}</p>` : ''}
+                </figcaption>
+              </figure>
+            `
+          )
+          .join('');
+      } else {
+        statusNoteEl.textContent = `ID #${crane.id} — Photos for this unit are on request from our stock desk.`;
+        galleryEl.innerHTML = `
+          <div class="sm:col-span-2 rounded-xl border border-slate-200 bg-slate-50 p-6 text-center space-y-2">
+            <p class="text-sm font-bold text-slate-900">Photos on Request (ID #${crane.id})</p>
+            <p class="text-xs text-slate-600 max-w-md mx-auto">
+              Direct yard and inspection photos for <strong>${crane.model}</strong> (ID #<strong>${crane.id}</strong>) are available on request. Click <strong>Request Specs / Quote</strong> below to request available photos and documentation.
+            </p>
+          </div>
+        `;
+      }
+
+      quoteBtn.onclick = function () {
+        closePhotoModal();
+        handleCardQuote(`${crane.model} [ID #${crane.id}]`, crane.category, crane.condition);
+      };
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePhotoModal() {
+      const modal = document.getElementById('photo-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      if (menu && !menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+        if (iconOpen) iconOpen.classList.remove('hidden');
+        if (iconClose) iconClose.classList.add('hidden');
+      }
+      syncPinnedHeaderOffset();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      if (!menu) return;
+      const isOpening = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !isOpening);
+      if (btn) btn.setAttribute('aria-expanded', String(isOpening));
+      if (iconOpen) iconOpen.classList.toggle('hidden', isOpening);
+      if (iconClose) iconClose.classList.toggle('hidden', !isOpening);
+      syncPinnedHeaderOffset();
+    }
+
+    function handleMainQuoteSubmit(event) {
+      event.preventDefault();
+      const errorEl = document.getElementById('form-error');
+      const successEl = document.getElementById('form-success');
+      const detailEl = document.getElementById('form-success-detail');
+      if (errorEl) errorEl.classList.add('hidden');
+      if (successEl) successEl.classList.add('hidden');
+
+      const name = (document.getElementById('inq-name')?.value || '').trim();
+      const company = (document.getElementById('inq-company')?.value || '').trim();
+      const email = (document.getElementById('inq-email')?.value || '').trim();
+      const destination = (document.getElementById('inq-destination')?.value || '').trim();
+      const craneType = document.getElementById('inq-type')?.value || 'Tower Crane';
+      const condition = document.getElementById('inq-condition')?.value || 'New or Used';
+      const notes = (document.getElementById('inq-notes')?.value || '').trim();
+
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!name || !company || !emailValid || !destination) {
+        if (errorEl) {
+          errorEl.textContent = 'Please enter your name, company, a valid work email, and destination/port.';
+          errorEl.classList.remove('hidden');
+        }
+        return;
+      }
+
+      if (successEl && detailEl) {
+        detailEl.textContent = `${name} (${company}) requested ${craneType} [${condition}] to ${destination}.${notes ? ` Notes: ${notes}` : ''}`;
+        successEl.classList.remove('hidden');
+      }
+    }
+
+    function handleModalQuoteSubmit(event) {
+      event.preventDefault();
+      const errorEl = document.getElementById('modal-error');
+      const successEl = document.getElementById('modal-success');
+      if (errorEl) errorEl.classList.add('hidden');
+      if (successEl) successEl.classList.add('hidden');
+
+      const unit = (document.getElementById('modal-unit')?.value || '').trim();
+      const name = (document.getElementById('modal-name')?.value || '').trim();
+      const email = (document.getElementById('modal-email')?.value || '').trim();
+      const destination = (document.getElementById('modal-destination')?.value || '').trim();
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (!name || !emailValid || !destination) {
+        if (errorEl) {
+          errorEl.textContent = 'Please complete your name, a valid work email, and delivery destination.';
+          errorEl.classList.remove('hidden');
+        }
+        return;
+      }
+
+      if (successEl) {
+        successEl.textContent = `Inquiry noted for ${unit} (${name}, ${email}) to ${destination}.`;
+        successEl.classList.remove('hidden');
+      }
+    }
+
+    function downloadGitHubIndexHtml() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'index.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      } catch (err) {
+        // Fallback if browser blocks programmatic blob download
+      }
+    }
+
+    function syncPinnedHeaderOffset() {
+      const headerEl = document.querySelector('header');
+      const mainEl = document.getElementById('main-content');
+      if (!headerEl || !mainEl) return;
+      mainEl.style.paddingTop = `${headerEl.offsetHeight}px`;
+    }
+  </script>
+</body>
+</html>
