@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roho Cranes — Inventory</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --card: #162032;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 0.75rem; }
+    .brand img { height: 40px; width: auto; border-radius: 6px; object-fit: contain; background: #fff; padding: 2px; }
+    .brand h1 { font-size: 1.25rem; font-weight: 700; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    input, select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    main { max-width: 1280px; margin: 1.5rem auto; padding: 0 1.5rem; }
+    .status-bar { color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card-top { display: flex; justify-content: space-between; gap: 0.5rem; align-items: flex-start; }
+    .badge {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      white-space: nowrap;
+    }
+    .title { font-size: 1rem; font-weight: 600; }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .summary { font-size: 0.875rem; color: #cbd5e1; }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.6rem;
+    }
+    .photo-pill { color: #38bdf8; font-weight: 500; }
+    .no-photo-pill { color: var(--muted); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.8);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 900px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.5rem;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .close-btn {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.4rem 0.75rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .close-btn:hover { border-color: var(--accent); }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.5rem 1rem;
+      background: var(--bg);
+      padding: 0.9rem;
+      border-radius: 8px;
+      margin-bottom: 1.25rem;
+      font-size: 0.875rem;
+    }
+    .specs span { color: var(--muted); display: block; font-size: 0.75rem; }
+    .photos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.9rem;
+    }
+    .photo-tile {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .photo-tile img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+      background: #0b1120;
+    }
+    .photo-caption {
+      padding: 0.5rem 0.65rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+    .empty-photos {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      background: var(--bg);
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      color: var(--accent);
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/New Logo Large.jpeg" alt="Roho Cranes Logo" onerror="this.style.display='none'" />
+      <div>
+        <h1>Roho Cranes Inventory</h1>
+        <div class="meta" id="dbMeta">Loading inventory...</div>
+      </div>
+    </div>
+    <div class="controls">
+      <input type="search" id="searchInput" placeholder="Search model, ID, capacity..." />
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+      </select>
+      <select id="photoFilter">
+        <option value="">All Items</option>
+        <option value="has">Has Photos</option>
+        <option value="none">No Photos</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="status-bar" id="statusBar"></div>
+    <div class="grid" id="inventoryGrid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="itemModal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle"></h2>
+          <div class="meta" id="modalSubtitle"></div>
+        </div>
+        <button class="close-btn" id="closeModalBtn">Close</button>
+      </div>
+      <div class="specs" id="modalSpecs"></div>
+      <div id="modalPhotosArea"></div>
+    </div>
+  </div>
+
+  <script>
+    const DB_URL = "private/cranes_inventory_database_v2_15.json";
+    const SLICE_URLS = [
+      "private/cranes_slice_1_of_4.json",
+      "private/cranes_slice_2_of_4.json",
+      "private/cranes_slice_3_of_4.json",
+      "private/cranes_slice_4_of_4.json"
+    ];
+
+    let allItems = [];
+    const gridEl = document.getElementById("inventoryGrid");
+    const statusBarEl = document.getElementById("statusBar");
+    const dbMetaEl = document.getElementById("dbMeta");
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const photoFilter = document.getElementById("photoFilter");
+    const modalBackdrop = document.getElementById("itemModal");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+
+    async function loadInventory() {
+      try {
+        const res = await fetch(DB_URL, { cache: "no-store" });
+        if (!res.ok) throw new Error("Main DB fetch failed");
+        const data = await res.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        dbMetaEl.textContent = `Version ${data.database_version || "v2.15"} • ${allItems.length} items`;
+      } catch (err) {
+        const responses = await Promise.all(
+          SLICE_URLS.map(u => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : { items: [] }))
+        );
+        const merged = [];
+        const seenIds = new Set();
+        for (const part of responses) {
+          for (const it of (part.items || [])) {
+            if (!seenIds.has(it.id)) {
+              seenIds.add(it.id);
+              merged.push(it);
+            }
+          }
+        }
+        allItems = merged;
+        dbMetaEl.textContent = `Slices v2.15 • ${allItems.length} items`;
+      }
+
+      populateCategories();
+      renderGrid();
+    }
+
+    function populateCategories() {
+      const cats = [...new Set(allItems.map(i => i.category).filter(Boolean))].sort();
+      for (const c of cats) {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        categoryFilter.appendChild(opt);
+      }
+    }
+
+    function getItemPhotos(item) {
+      return Array.isArray(item.photos) ? item.photos : [];
+    }
+
+    function renderGrid() {
+      const q = searchInput.value.trim().toLowerCase();
+      const cat = categoryFilter.value;
+      const pf = photoFilter.value;
+
+      const filtered = allItems.filter(item => {
+        const photos = getItemPhotos(item);
+        if (cat && item.category !== cat) return false;
+        if (pf === "has" && photos.length === 0) return false;
+        if (pf === "none" && photos.length > 0) return false;
+        if (q) {
+          const hay = [item.id, item.model, item.category, item.type, item.max_capacity, item.summary]
+            .filter(Boolean).join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      statusBarEl.textContent = `Showing ${filtered.length} of ${allItems.length} items — click any item to view photos`;
+      gridEl.innerHTML = "";
+
+      for (const item of filtered) {
+        const photos = getItemPhotos(item);
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div>
+            <div class="card-top">
+              <div class="title">${escapeHtml(item.model || item.id)}</div>
+              <span class="badge">${escapeHtml(item.id || "")}</span>
+            </div>
+            <div class="meta">${escapeHtml(item.category || "")} • ${escapeHtml(item.year || "N/A")} • Max: ${escapeHtml(item.max_capacity || "N/A")}</div>
+            <p class="summary">${escapeHtml(item.summary || "")}</p>
+          </div>
+          <div class="card-footer">
+            <span>${escapeHtml(item.availability || "")}</span>
+            <span class="${photos.length ? "photo-pill" : "no-photo-pill"}">${photos.length ? `${photos.length} photo(s)` : "No photos"}</span>
+          </div>
+        `;
+        card.addEventListener("click", () => openItemModal(item));
+        gridEl.appendChild(card);
+      }
+    }
+
+    function openItemModal(item) {
+      const photos = getItemPhotos(item);
+      document.getElementById("modalTitle").textContent = item.model || item.id;
+      document.getElementById("modalSubtitle").textContent = `${item.id} • ${item.category || ""} • ${item.condition || ""}`;
+
+      const specsEl = document.getElementById("modalSpecs");
+      const specPairs = [
+        ["Year", item.year],
+        ["Max Capacity", item.max_capacity],
+        ["Tip Load", item.tip_load],
+        ["Jib / Boom", item.jib_or_boom],
+        ["Availability", item.availability],
+        ["Reference", item.raw_ref]
+      ];
+      specsEl.innerHTML = specPairs
+        .map(([k, v]) => `<div><span>${escapeHtml(k)}</span>${escapeHtml(v || "N/A")}</div>`)
+        .join("");
+
+      const photosArea = document.getElementById("modalPhotosArea");
+      if (!photos.length) {
+        photosArea.innerHTML = `<div class="empty-photos">No Photo's Availabe , Please request</div>`;
+      } else {
+        photosArea.innerHTML = `<div class="photos-grid">${
+          photos.map(p => {
+            const url = typeof p === "string" ? p : p.url;
+            const caption = typeof p === "string" ? p : (p.offer_label || p.url || "");
+            return `
+              <div class="photo-tile">
+                <img src="${escapeHtml(url)}" alt="${escapeHtml(caption)}" loading="lazy" />
+                <div class="photo-caption">${escapeHtml(caption)}</div>
+              </div>
+            `;
+          }).join("")
+        }</div>`;
+      }
+
+      modalBackdrop.classList.add("open");
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    searchInput.addEventListener("input", renderGrid);
+    categoryFilter.addEventListener("change", renderGrid);
+    photoFilter.addEventListener("change", renderGrid);
+    closeModalBtn.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", e => { if (e.target === modalBackdrop) closeModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+    loadInventory();
+  </script>
+</body>
+</html>
