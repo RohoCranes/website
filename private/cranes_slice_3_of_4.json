@@ -1,0 +1,1825 @@
+{
+  "company": "Roho Cranes",
+  "website": "RohoCranes.com",
+  "repository": "RohoCranes/website",
+  "branch": "main",
+  "database_version": "v2.21-hd23-226-used",
+  "categorization_rules": {
+    "bases_grouping": "Fixing Angles (F/A) and Collars are grouped under Bases with explicit base_subtype tags ('Fixing Angles' or 'Collars').",
+    "distinct_units": "Separate units and offers of the same model remain distinct records."
+  },
+  "total_items": 119,
+  "whatsapp_photo_import": {
+    "chat_file": "_chat.txt",
+    "total_batches_parsed": 107,
+    "total_photos_referenced": 910,
+    "directly_mapped_photos": 719,
+    "ambiguous_batches_count": 37,
+    "ambiguous_photos_count": 191,
+    "notes": "Supplier names are omitted from public-facing summaries; ambiguous/unlabeled photo batches are left unattached pending confirmation."
+  },
+  "strict_photo_matching": {
+    "rule": "Strict model + year + variant/offer matching; no artificial photo cap; no cross-year or variant bleed.",
+    "photos_before": 1614,
+    "photos_after": 1260,
+    "items_with_photos": 48
+  },
+  "multi_unit_separation": {
+    "rule": "Multi-unit and multi-offer records remain strictly separate; shared/ambiguous year or offer pools are not duplicated across distinct units.",
+    "cleared_ambiguous_photo_entries": 813,
+    "items_with_photos": 34,
+    "total_photo_entries": 447
+  },
+  "uncertain_photo_policy": {
+    "policy": "Uncertain or ambiguous photo matches are left unattached so only 1-to-1 verified model + year + variant/offer photos remain attached.",
+    "kept_photos": 459,
+    "left_unattached_photos": 0,
+    "items_with_photos": 36
+  },
+  "slice_info": {
+    "part": 3,
+    "of": 4,
+    "id_range": "RC27-061..RC27-090",
+    "count": 30
+  },
+  "items": [
+    {
+      "id": "RC27-061",
+      "raw_ref": "PDF-YONGMAO-STT200A-2021",
+      "model": "Yongmao STT200A (7015-10) (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t Class",
+      "jib_or_boom": "70 m Class",
+      "availability": "Export Ready",
+      "summary": "10 t max capacity, L68B2 mast section.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-062",
+      "raw_ref": "PDF-ZOOMLION-T1200-64",
+      "model": "Zoomlion T1200-64 (Brand New)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "New",
+      "year": "2025",
+      "max_capacity": "64 t",
+      "tip_load": "On Load Chart",
+      "jib_or_boom": "Full Jib Spec",
+      "availability": "Export Ready",
+      "summary": "Brand new flat-top crane with full jib, climbing cage, and foundation anchors (10 x 40' HC + 2 x 40' FR).",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-063",
+      "raw_ref": "PDF-ZOOMLION-T7530-20-2017",
+      "model": "Zoomlion T7530-20 (2017)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2017",
+      "max_capacity": "20 t",
+      "tip_load": "3 t",
+      "jib_or_boom": "75 m Class",
+      "availability": "Export Ready",
+      "summary": "60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000952-PHOTO-2026-07-13-08-54-39.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000953-PHOTO-2026-07-13-08-54-40.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000954-PHOTO-2026-07-13-08-54-40.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000955-PHOTO-2026-07-13-08-54-40.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000956-PHOTO-2026-07-13-08-54-41.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000957-PHOTO-2026-07-13-08-54-41.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000958-PHOTO-2026-07-13-08-54-41.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000959-PHOTO-2026-07-13-08-54-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000960-PHOTO-2026-07-13-08-54-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000961-PHOTO-2026-07-13-08-54-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000962-PHOTO-2026-07-13-08-54-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000963-PHOTO-2026-07-13-08-54-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7530-20 (2017)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-064",
+      "raw_ref": "PDF-ZOOMLION-7527-16-2021",
+      "model": "Zoomlion 7527-16 (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "16 t",
+      "tip_load": "2.7 t Class",
+      "jib_or_boom": "75 m",
+      "availability": "Export Ready",
+      "summary": "75 m jib, K mast; shipping 7 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-065",
+      "raw_ref": "PDF-ZOOMLION-7527-16-2020",
+      "model": "Zoomlion 7527-16 (2020) (Refurbished)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Refurbished",
+      "year": "2020",
+      "max_capacity": "16 t",
+      "tip_load": "2.7 t",
+      "jib_or_boom": "75 m",
+      "availability": "Export Ready",
+      "summary": "Refurbished unit with 75 m jib, 60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001105-PHOTO-2026-08-14-12-04-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001106-PHOTO-2026-08-14-12-04-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001107-PHOTO-2026-08-14-12-04-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001108-PHOTO-2026-08-14-12-04-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001109-PHOTO-2026-08-14-12-04-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001110-PHOTO-2026-08-14-12-04-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001111-PHOTO-2026-08-14-12-04-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001112-PHOTO-2026-08-14-12-04-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001113-PHOTO-2026-08-14-12-04-31.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001114-PHOTO-2026-08-14-12-04-31.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001115-PHOTO-2026-08-14-12-04-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001116-PHOTO-2026-08-14-12-04-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001117-PHOTO-2026-08-14-12-04-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001118-PHOTO-2026-08-14-12-04-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001119-PHOTO-2026-08-14-12-04-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001120-PHOTO-2026-08-14-12-04-34.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001121-PHOTO-2026-08-14-12-04-34.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 7527-16 (2020, Refurbished)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-066",
+      "raw_ref": "PDF-ZOOMLION-T7525-16D-2019",
+      "model": "Zoomlion T7525-16D (2019)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2019",
+      "max_capacity": "16 t",
+      "tip_load": "2.5 t",
+      "jib_or_boom": "75 m",
+      "availability": "Export Ready",
+      "summary": "75 m jib, 60 m free-standing height; shipping 7 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001542-PHOTO-2026-11-29-11-45-04.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001543-PHOTO-2026-11-29-11-45-04.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001544-PHOTO-2026-11-29-11-45-05.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001545-PHOTO-2026-11-29-11-45-05.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001546-PHOTO-2026-11-29-11-45-05.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001547-PHOTO-2026-11-29-11-45-06.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001548-PHOTO-2026-11-29-11-45-06.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001549-PHOTO-2026-11-29-11-45-06.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001550-PHOTO-2026-11-29-11-45-07.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001551-PHOTO-2026-11-29-11-45-07.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001552-PHOTO-2026-11-29-11-45-07.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001553-PHOTO-2026-11-29-11-45-08.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001554-PHOTO-2026-11-29-11-45-08.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001555-PHOTO-2026-11-29-11-45-08.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001556-PHOTO-2026-11-29-11-45-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001557-PHOTO-2026-11-29-11-45-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001558-PHOTO-2026-11-29-11-45-10.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001559-PHOTO-2026-11-29-11-45-10.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001560-PHOTO-2026-11-29-11-45-10.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001561-PHOTO-2026-11-29-11-45-11.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7525-16D (2019)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-067",
+      "raw_ref": "PDF-ZOOMLION-W350-16T-2020",
+      "model": "Zoomlion W350-16T (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "16 t",
+      "tip_load": "2.2 t",
+      "jib_or_boom": "80 m",
+      "availability": "Export Ready",
+      "summary": "80 m jib, 62 m free-standing height, 2.2 x 2.2 x 3 m mast sections; shipping 6 x 40' HC + 2 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000164-PHOTO-2026-01-31-13-45-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000165-PHOTO-2026-01-31-13-45-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000166-PHOTO-2026-01-31-13-45-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000167-PHOTO-2026-01-31-13-45-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000168-PHOTO-2026-01-31-13-45-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000169-PHOTO-2026-01-31-13-45-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000170-PHOTO-2026-01-31-13-45-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W350-16T (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-068",
+      "raw_ref": "PDF-ZOOMLION-R275-12-2022",
+      "model": "Zoomlion R275-12 (2022)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2022",
+      "max_capacity": "12 t",
+      "tip_load": "2.7 t",
+      "jib_or_boom": "Flat-Top Spec",
+      "availability": "Export Ready",
+      "summary": "70 m free-standing height; shipping 8 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001034-PHOTO-2026-07-30-12-32-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001035-PHOTO-2026-07-30-12-32-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001036-PHOTO-2026-07-30-12-32-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001037-PHOTO-2026-07-30-12-32-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001038-PHOTO-2026-07-30-12-32-56.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001039-PHOTO-2026-07-30-12-32-56.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001040-PHOTO-2026-07-30-12-32-56.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion R275-12 (2022)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-069",
+      "raw_ref": "PDF-ZOOMLION-T7020-12E-2019",
+      "model": "Zoomlion T7020-12E (2019)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2019",
+      "max_capacity": "12 t",
+      "tip_load": "2 t",
+      "jib_or_boom": "70 m",
+      "availability": "Export Ready",
+      "summary": "70 m jib, 60 m free-standing height, L68 mast; shipping 6 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000152-PHOTO-2026-01-26-10-19-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000153-PHOTO-2026-01-26-10-19-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000154-PHOTO-2026-01-26-10-19-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000155-PHOTO-2026-01-26-10-19-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000156-PHOTO-2026-01-26-10-19-44.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000157-PHOTO-2026-01-26-10-19-44.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000158-PHOTO-2026-01-26-10-19-44.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000159-PHOTO-2026-01-26-10-19-45.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000160-PHOTO-2026-01-26-10-19-45.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000161-PHOTO-2026-01-26-10-19-46.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000173-PHOTO-2026-02-04-09-13-30.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000174-PHOTO-2026-02-04-09-13-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000175-PHOTO-2026-02-04-09-13-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000176-PHOTO-2026-02-04-09-13-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000177-PHOTO-2026-02-04-09-13-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000178-PHOTO-2026-02-04-09-13-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000179-PHOTO-2026-02-04-09-13-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000180-PHOTO-2026-02-04-09-13-34.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000181-PHOTO-2026-02-04-09-13-34.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000182-PHOTO-2026-02-04-09-13-34.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000450-PHOTO-2026-03-05-09-21-24.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000451-PHOTO-2026-03-05-09-21-24.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000452-PHOTO-2026-03-05-09-21-24.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000453-PHOTO-2026-03-05-09-21-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000454-PHOTO-2026-03-05-09-21-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000455-PHOTO-2026-03-05-09-21-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000456-PHOTO-2026-03-05-09-21-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000457-PHOTO-2026-03-05-09-21-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000458-PHOTO-2026-03-05-09-21-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000459-PHOTO-2026-03-05-09-21-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000460-PHOTO-2026-03-05-09-21-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000461-PHOTO-2026-03-05-09-21-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T7020-12E (2019)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-070",
+      "raw_ref": "PDF-ZOOMLION-WA7025-12-2022",
+      "model": "Zoomlion WA7025-12 (2022)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2022",
+      "max_capacity": "12 t",
+      "tip_load": "2.5 t Class",
+      "jib_or_boom": "70 m Class",
+      "availability": "Export Ready",
+      "summary": "12 t max capacity tower crane from stock list.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-071",
+      "raw_ref": "PDF-ZOOMLION-WA7025-12E-2024",
+      "model": "Zoomlion WA7025-12E (2024) (New, Unused)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "New",
+      "year": "2024",
+      "max_capacity": "12 t",
+      "tip_load": "2.5 t Class",
+      "jib_or_boom": "70 m Class",
+      "availability": "Export Ready",
+      "summary": "New, unused unit with climbing cage (telescope) included, no counterweights; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000220-PHOTO-2026-02-09-11-47-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA7025-12E (2024, New/Unused)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000221-PHOTO-2026-02-09-11-47-31.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA7025-12E (2024, New/Unused)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-072",
+      "raw_ref": "PDF-ZOOMLION-WA7025-12E-2023",
+      "model": "Zoomlion WA7025-12E (2023)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2023",
+      "max_capacity": "12 t",
+      "tip_load": "2.5 t",
+      "jib_or_boom": "70 m",
+      "availability": "Export Ready",
+      "summary": "70 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-073",
+      "raw_ref": "PDF-ZOOMLION-WA7025-12E-2022",
+      "model": "Zoomlion WA7025-12E (2022)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2022",
+      "max_capacity": "12 t",
+      "tip_load": "2.5 t",
+      "jib_or_boom": "70 m",
+      "availability": "Available for Dispatch",
+      "summary": "70 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-074",
+      "raw_ref": "PDF-ZOOMLION-6515-10E-2020",
+      "model": "Zoomlion 6515-10E (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t",
+      "jib_or_boom": "65 m",
+      "availability": "Available for Dispatch",
+      "summary": "65 m jib, 60 m free-standing height, L68B1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-075",
+      "raw_ref": "PDF-ZOOMLION-7015-10-2016",
+      "model": "Zoomlion 7015-10 (2016)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2016",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t",
+      "jib_or_boom": "70 m",
+      "availability": "Export Ready",
+      "summary": "70 m jib, 60 m free-standing height, L68A1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-076",
+      "raw_ref": "PDF-ZOOMLION-T6515-10E-2020",
+      "model": "Zoomlion T6515-10E (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t",
+      "jib_or_boom": "65 m",
+      "availability": "Export Ready",
+      "summary": "65 m jib, 60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000716-PHOTO-2026-05-28-17-18-47.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000717-PHOTO-2026-05-28-17-18-48.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000718-PHOTO-2026-05-28-17-18-48.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000719-PHOTO-2026-05-28-17-18-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000720-PHOTO-2026-05-28-17-18-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000721-PHOTO-2026-05-28-17-18-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000722-PHOTO-2026-05-28-17-18-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000723-PHOTO-2026-05-28-17-18-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000724-PHOTO-2026-05-28-17-18-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000725-PHOTO-2026-05-28-17-18-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6515-10E (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-077",
+      "raw_ref": "PDF-ZOOMLION-T6520-10-2020",
+      "model": "Zoomlion T6520-10 (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "10 t",
+      "tip_load": "2 t",
+      "jib_or_boom": "65 m Class",
+      "availability": "Export Ready",
+      "summary": "60 m free-standing height, 2 x 2 x 3 m mast sections, internal climbing (frame on request); 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001416-PHOTO-2026-11-01-14-10-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001417-PHOTO-2026-11-01-14-10-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001418-PHOTO-2026-11-01-14-10-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001419-PHOTO-2026-11-01-14-10-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001420-PHOTO-2026-11-01-14-10-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001421-PHOTO-2026-11-01-14-10-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001422-PHOTO-2026-11-01-14-10-53.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001423-PHOTO-2026-11-01-14-10-53.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001424-PHOTO-2026-11-01-14-10-53.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001425-PHOTO-2026-11-01-14-10-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001426-PHOTO-2026-11-01-14-10-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001427-PHOTO-2026-11-01-14-10-54.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001428-PHOTO-2026-11-01-14-10-55.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001429-PHOTO-2026-11-01-14-10-55.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001430-PHOTO-2026-11-01-14-10-55.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10 (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-078",
+      "raw_ref": "PDF-ZOOMLION-T6520-10E-2021",
+      "model": "Zoomlion T6520-10E (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "10 t",
+      "tip_load": "2 t",
+      "jib_or_boom": "65 m",
+      "availability": "Export Ready",
+      "summary": "65 m jib, 60 m free-standing height, L68A1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000528-PHOTO-2026-03-23-13-58-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000529-PHOTO-2026-03-23-13-58-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000530-PHOTO-2026-03-23-13-58-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000531-PHOTO-2026-03-23-13-58-09.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000532-PHOTO-2026-03-23-13-58-10.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000533-PHOTO-2026-03-23-13-58-10.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000534-PHOTO-2026-03-23-13-58-11.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000535-PHOTO-2026-03-23-13-58-12.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000536-PHOTO-2026-03-23-13-58-12.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000537-PHOTO-2026-03-23-13-58-12.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000538-PHOTO-2026-03-23-13-58-13.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000539-PHOTO-2026-03-23-13-58-13.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000540-PHOTO-2026-03-23-13-58-13.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000541-PHOTO-2026-03-23-13-58-13.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000542-PHOTO-2026-03-23-13-58-14.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000543-PHOTO-2026-03-23-13-58-14.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000544-PHOTO-2026-03-23-13-58-14.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000545-PHOTO-2026-03-23-13-58-15.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000546-PHOTO-2026-03-23-13-58-15.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000547-PHOTO-2026-03-23-13-58-15.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000548-PHOTO-2026-03-23-13-58-16.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion T6520-10E (2021)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-079",
+      "raw_ref": "PDF-ZOOMLION-W6515-10-2020",
+      "model": "Zoomlion W6515-10 (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t",
+      "jib_or_boom": "65 m Class",
+      "availability": "Export Ready",
+      "summary": "60 m free-standing height; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000751-PHOTO-2026-06-11-12-51-24.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000752-PHOTO-2026-06-11-12-51-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000753-PHOTO-2026-06-11-12-51-25.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000754-PHOTO-2026-06-11-12-51-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000755-PHOTO-2026-06-11-12-51-26.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000756-PHOTO-2026-06-11-12-51-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000757-PHOTO-2026-06-11-12-51-27.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000758-PHOTO-2026-06-11-12-51-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000759-PHOTO-2026-06-11-12-51-28.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000760-PHOTO-2026-06-11-12-51-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000761-PHOTO-2026-06-11-12-51-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000762-PHOTO-2026-06-11-12-51-30.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10 (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-080",
+      "raw_ref": "PDF-ZOOMLION-W6515-10F-2020",
+      "model": "Zoomlion W6515-10F (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t Class",
+      "jib_or_boom": "65 m Class",
+      "availability": "Export Ready",
+      "summary": "45 m free-standing height, L46 mast sections (1.6 x 1.6 x 3 m); shipping 6 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000799-PHOTO-2026-06-15-14-40-44.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000800-PHOTO-2026-06-15-14-40-46.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000801-PHOTO-2026-06-15-14-40-47.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000802-PHOTO-2026-06-15-14-40-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001333-PHOTO-2026-10-02-09-10-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001334-PHOTO-2026-10-02-09-10-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001335-PHOTO-2026-10-02-09-10-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001336-PHOTO-2026-10-02-09-10-52.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6515-10F (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-081",
+      "raw_ref": "PDF-ZOOMLION-WA7015-10-2021",
+      "model": "Zoomlion WA7015-10 (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "10 t",
+      "tip_load": "1.5 t Class",
+      "jib_or_boom": "65 m",
+      "availability": "Export Ready",
+      "summary": "65 m jib, L68B1 mast; shipping 5 x 40' HC + 1 x 40' FR.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-082",
+      "raw_ref": "PDF-ZOOMLION-6013-8F-2020",
+      "model": "Zoomlion 6013-8F (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "8 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "60 m jib, 45 m free-standing height, L46 mast; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001345-PHOTO-2026-10-15-07-54-16.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001346-PHOTO-2026-10-15-07-54-17.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001347-PHOTO-2026-10-15-07-54-18.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001348-PHOTO-2026-10-15-07-54-18.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001349-PHOTO-2026-10-15-07-54-19.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001350-PHOTO-2026-10-15-07-54-19.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001351-PHOTO-2026-10-15-07-54-20.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001352-PHOTO-2026-10-15-07-54-20.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001353-PHOTO-2026-10-15-07-54-20.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001354-PHOTO-2026-10-15-07-54-21.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001355-PHOTO-2026-10-15-07-54-21.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001356-PHOTO-2026-10-15-07-54-21.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion 6013-8F (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-083",
+      "raw_ref": "PDF-ZOOMLION-W6013-8-2020",
+      "model": "Zoomlion W6013-8 (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "8 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "60 m jib, 45 m free-standing height; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001458-PHOTO-2026-11-16-15-52-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001459-PHOTO-2026-11-16-15-52-35.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001460-PHOTO-2026-11-16-15-52-35.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001461-PHOTO-2026-11-16-15-52-36.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001462-PHOTO-2026-11-16-15-52-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001463-PHOTO-2026-11-16-15-52-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6013-8 (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-084",
+      "raw_ref": "PDF-ZOOMLION-W6017-8-2020",
+      "model": "Zoomlion W6017-8 (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "8 t",
+      "tip_load": "1.7 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "60 m jib, 45 m free-standing height, L46 mast; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000654-PHOTO-2026-04-22-08-42-57.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000655-PHOTO-2026-04-22-08-42-57.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000656-PHOTO-2026-04-22-08-42-58.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000657-PHOTO-2026-04-22-08-42-59.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000658-PHOTO-2026-04-22-08-42-59.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000659-PHOTO-2026-04-22-08-42-59.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000660-PHOTO-2026-04-22-08-42-59.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000661-PHOTO-2026-04-22-08-43-00.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000662-PHOTO-2026-04-22-08-43-00.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000663-PHOTO-2026-04-22-08-43-00.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000664-PHOTO-2026-04-22-08-43-01.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000665-PHOTO-2026-04-22-08-43-01.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000666-PHOTO-2026-04-22-08-43-01.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000667-PHOTO-2026-04-22-08-43-01.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion W6017-8 (2020)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-085",
+      "raw_ref": "PDF-ZOOMLION-WA6013-6-2021",
+      "model": "Zoomlion WA6013-6 (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "6 t",
+      "tip_load": "1.3 t Class",
+      "jib_or_boom": "60 m Class",
+      "availability": "Export Ready",
+      "summary": "6 t max capacity, 40.5 m free-standing height; shipping 6 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00001001-PHOTO-2026-07-22-15-19-47.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001002-PHOTO-2026-07-22-15-19-48.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001003-PHOTO-2026-07-22-15-19-48.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001004-PHOTO-2026-07-22-15-19-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001005-PHOTO-2026-07-22-15-19-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001006-PHOTO-2026-07-22-15-19-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001007-PHOTO-2026-07-22-15-19-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001008-PHOTO-2026-07-22-15-19-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001009-PHOTO-2026-07-22-15-19-51.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6 (2021)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-086",
+      "raw_ref": "PDF-ZOOMLION-WA6013-6F-2021",
+      "model": "Zoomlion WA6013-6F (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "6 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "60 m jib, 45 m free-standing height, L46A1 mast; shipping 4 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000518-PHOTO-2026-03-16-13-05-35.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000519-PHOTO-2026-03-16-13-05-35.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000520-PHOTO-2026-03-16-13-05-36.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000521-PHOTO-2026-03-16-13-05-36.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000522-PHOTO-2026-03-16-13-05-36.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000523-PHOTO-2026-03-16-13-05-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000524-PHOTO-2026-03-16-13-05-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000525-PHOTO-2026-03-16-13-05-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "Zoomlion WA6013-6F (2021)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-087",
+      "raw_ref": "PDF-ZTM-7525-16-2020",
+      "model": "ZTM 7525-16 (2020)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2020",
+      "max_capacity": "16 t",
+      "tip_load": "2.5 t Class",
+      "jib_or_boom": "75 m",
+      "availability": "Export Ready",
+      "summary": "16 t max capacity, 75 m jib length tower crane from stock list.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-088",
+      "raw_ref": "PDF-ZTM-6013-6-2022",
+      "model": "ZTM 6013-6 (2022)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2022",
+      "max_capacity": "6 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "Flat-Top crane with 60 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    },
+    {
+      "id": "RC27-089",
+      "raw_ref": "PDF-ZTM-6013-6-2021",
+      "model": "ZTM 6013-6 (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "6 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "60 m",
+      "availability": "Export Ready",
+      "summary": "Flat-Top crane with 60 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": [
+        {
+          "url": "images/whatsapp/frank/00000093-PHOTO-2025-12-25-14-36-29.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000094-PHOTO-2025-12-25-14-36-30.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000095-PHOTO-2025-12-25-14-36-30.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000096-PHOTO-2025-12-25-14-36-31.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000097-PHOTO-2025-12-25-14-36-31.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000098-PHOTO-2025-12-25-14-36-32.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000099-PHOTO-2025-12-25-14-36-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000100-PHOTO-2025-12-25-14-36-33.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000671-PHOTO-2026-04-27-08-21-48.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000672-PHOTO-2026-04-27-08-21-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000673-PHOTO-2026-04-27-08-21-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000674-PHOTO-2026-04-27-08-21-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000675-PHOTO-2026-04-27-08-21-49.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000676-PHOTO-2026-04-27-08-21-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000677-PHOTO-2026-04-27-08-21-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000678-PHOTO-2026-04-27-08-21-50.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000696-PHOTO-2026-05-11-08-02-36.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000697-PHOTO-2026-05-11-08-02-37.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000698-PHOTO-2026-05-11-08-02-38.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000699-PHOTO-2026-05-11-08-02-38.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000700-PHOTO-2026-05-11-08-02-38.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000701-PHOTO-2026-05-11-08-02-38.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000702-PHOTO-2026-05-11-08-02-39.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00000703-PHOTO-2026-05-11-08-02-39.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001073-PHOTO-2026-08-07-10-03-40.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001074-PHOTO-2026-08-07-10-03-40.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001075-PHOTO-2026-08-07-10-03-41.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001076-PHOTO-2026-08-07-10-03-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001077-PHOTO-2026-08-07-10-03-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001078-PHOTO-2026-08-07-10-03-42.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001079-PHOTO-2026-08-07-10-03-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        },
+        {
+          "url": "images/whatsapp/frank/00001080-PHOTO-2026-08-07-10-03-43.jpg",
+          "source": "_chat.txt (Frank tower crane)",
+          "offer_label": "ZTM 6013-6 (2021)"
+        }
+      ]
+    },
+    {
+      "id": "RC27-090",
+      "raw_ref": "PDF-6513-8-2021",
+      "model": "6513-8 (2021)",
+      "category": "Tower Cranes",
+      "website_category": "Flat-Top / Topless",
+      "type": "Flat-Top / Topless",
+      "condition": "Used",
+      "year": "2021",
+      "max_capacity": "8 t",
+      "tip_load": "1.3 t",
+      "jib_or_boom": "65 m",
+      "availability": "Export Ready",
+      "summary": "8 t max capacity, 1.3 t tip capacity, 65 m jib, 45 m free-standing height, L46A1 mast; shipping 5 x 40' HC.",
+      "currently_none_available": false,
+      "source_file": "index.html / Tower Cranes.csv",
+      "photos": []
+    }
+  ]
+}
